@@ -1362,7 +1362,21 @@ document.getElementById("reviewForm").addEventListener("submit", function (e) {
 
     document.getElementById("reviewGrid").appendChild(card);
 
-    alert("Thank you for your review!");
+    // WhatsApp par customer review ka message bhejne ke liye
+    let whatsappMessage =
+        "New Customer Review ⭐\n\n" +
+        "Name: " + name + "\n" +
+        "Rating: " + "★".repeat(rating) + "\n" +
+        "Review: " + message;
+
+    let whatsappURL =
+        "https://wa.me/916350379699?text=" +
+        encodeURIComponent(whatsappMessage);
+
+    alert("Thank you for your review! WhatsApp is opening...");
+
+    // WhatsApp open hoga; customer Send button dabakar review bhejega
+    window.open(whatsappURL, "_blank");
 
     this.reset();
 
