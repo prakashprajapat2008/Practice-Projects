@@ -645,14 +645,59 @@ footer {
     }
 }
 
-/* MOBILE */
 
-@media(max-width:600px) {
+/* ================================
+   RESPONSIVE DESIGN - ALL DEVICES
+================================ */
+
+/* TABLET */
+@media (max-width: 1024px) {
+
+    .navbar {
+        padding: 12px 3%;
+        gap: 15px;
+    }
+
+    .navbar nav {
+        gap: 15px;
+    }
+
+    .navbar nav a {
+        font-size: 14px;
+    }
+
+    .hero {
+        padding: 40px 5%;
+    }
+
+    .hero h1 {
+        font-size: 55px;
+    }
+
+    .section {
+        padding: 50px 5%;
+    }
+
+    .category-grid,
+    .product-grid,
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about {
+        gap: 25px;
+    }
+}
+
+/* MOBILE - 768px */
+@media (max-width: 768px) {
+
     .topbar {
         justify-content: center;
         text-align: center;
-        font-size: 10px;
+        font-size: 11px;
         flex-wrap: wrap;
+        padding: 8px;
     }
 
     .social-top {
@@ -660,47 +705,60 @@ footer {
     }
 
     .navbar {
-        top: 38px;
-        padding: 10px;
+        position: relative;
+        top: 0;
+        padding: 10px 4%;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
         gap: 12px;
     }
 
- .logo img {
-    width: 65px;
-    height: 65px;
-    object-fit: cover;
-    border-radius: 50%;
-    border: 3px solid var(--gold);
-}
+    .logo img {
+        width: 60px;
+        height: 60px;
+        object-fit: cover;
+        border-radius: 50%;
+        border: 3px solid var(--gold);
+    }
 
     .navbar nav {
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
         gap: 12px;
     }
 
     .navbar nav a {
-        font-size: 12px;
+        font-size: 13px;
     }
 
     .nav-right {
         width: 100%;
+        display: flex;
         justify-content: center;
+        flex-wrap: wrap;
     }
 
     .nav-right input {
-        width: 60%;
+        width: 70%;
+        max-width: 300px;
     }
 
     .hero {
-        min-height: 390px;
-        padding: 30px 7%;
+        min-height: 400px;
+        padding: 35px 5%;
+        background-position: center;
+        text-align: center;
     }
 
     .welcome {
-        font-size: 22px;
+        font-size: clamp(17px, 4vw, 22px);
     }
 
     .hero h1 {
-        font-size: 43px;
+        font-size: clamp(30px, 7vw, 45px);
     }
 
     .hero h3 {
@@ -712,16 +770,17 @@ footer {
     }
 
     .slider-controls {
-        right: 15px;
-        bottom: 15px;
+        right: 12px;
+        bottom: 12px;
     }
 
     .features {
         grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
     }
 
     .feature h3 {
-        font-size: 12px;
+        font-size: 13px;
     }
 
     .section {
@@ -733,7 +792,8 @@ footer {
     }
 
     .section-heading h2 {
-        font-size: 23px;
+        font-size: 24px;
+        text-align: center;
     }
 
     .section-heading span {
@@ -747,7 +807,7 @@ footer {
     .review-grid,
     .about-features,
     .footer-content {
-        grid-template-columns: 1fr;
+        grid-template-columns: repeat(2, 1fr);
     }
 
     .category-card {
@@ -755,7 +815,97 @@ footer {
     }
 
     .category-card img {
+        width: 100%;
+        height: 190px;
+        object-fit: cover;
+    }
+
+    .gallery-grid img {
+        width: 100%;
         height: 200px;
+        object-fit: cover;
+    }
+
+    .about-image img {
+        width: 100%;
+        height: 250px;
+        object-fit: cover;
+    }
+
+    .about-content h2 {
+        font-size: 26px;
+    }
+
+    .contact h2 {
+        font-size: 28px;
+    }
+
+    .contact-details {
+        font-size: 13px;
+    }
+
+    .footer-content {
+        text-align: center;
+    }
+
+}
+
+/* SMALL MOBILE - 600px */
+@media (max-width: 600px) {
+
+    .topbar {
+        font-size: 10px;
+    }
+
+    .navbar {
+        gap: 10px;
+    }
+
+    .navbar nav {
+        gap: 10px;
+    }
+
+    .navbar nav a {
+        font-size: 12px;
+    }
+
+    .hero {
+        min-height: 380px;
+        padding: 30px 5%;
+    }
+
+    .hero h1 {
+        font-size: clamp(28px, 8vw, 40px);
+    }
+
+    .hero h3 {
+        font-size: 16px;
+    }
+
+    .hero-description {
+        font-size: 12px;
+    }
+
+    .features {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .feature h3 {
+        font-size: 12px;
+    }
+
+    .category-grid,
+    .product-grid,
+    .gallery-grid,
+    .about,
+    .review-grid,
+    .about-features,
+    .footer-content {
+        grid-template-columns: 1fr;
+    }
+
+    .category-card img {
+        height: 220px;
     }
 
     .gallery-grid img {
@@ -767,21 +917,144 @@ footer {
     }
 
     .about-content h2 {
-        font-size: 27px;
+        font-size: 24px;
     }
 
     .contact h2 {
-        font-size: 30px;
+        font-size: 26px;
     }
 
-    .contact-details {
+    .section-heading h2 {
+        font-size: 22px;
+    }
+
+}
+
+/* EXTRA SMALL MOBILE - 400px */
+@media (max-width: 400px) {
+
+    .topbar {
+        font-size: 9px;
+        padding: 6px 3px;
+    }
+
+    .navbar {
+        padding: 8px 3%;
+        gap: 8px;
+    }
+
+    .logo img {
+        width: 50px;
+        height: 50px;
+    }
+
+    .navbar nav {
+        gap: 8px;
+    }
+
+    .navbar nav a {
+        font-size: 11px;
+    }
+
+    .nav-right input {
+        width: 65%;
+        font-size: 12px;
+    }
+
+    .hero {
+        min-height: 340px;
+        padding: 25px 4%;
+    }
+
+    .hero h1 {
+        font-size: 29px;
+    }
+
+    .hero h3 {
+        font-size: 14px;
+    }
+
+    .hero-description {
+        font-size: 11px;
+    }
+
+    .features {
+        gap: 8px;
+    }
+
+    .feature {
+        padding: 10px 5px;
+    }
+
+    .feature h3 {
+        font-size: 11px;
+    }
+
+    .section {
+        padding: 30px 4%;
+    }
+
+    .section-heading h2 {
+        font-size: 20px;
+    }
+
+    .category-card img {
+        height: 190px;
+    }
+
+    .gallery-grid img {
+        height: 200px;
+    }
+
+    .contact h2 {
+        font-size: 23px;
+    }
+
+}
+
+/* VERY SMALL MOBILE - 320px */
+@media (max-width: 340px) {
+
+    .navbar nav {
+        gap: 6px;
+    }
+
+    .navbar nav a {
+        font-size: 10px;
+    }
+
+    .hero h1 {
+        font-size: 25px;
+    }
+
+    .hero h3 {
         font-size: 13px;
     }
 
-    .footer-content {
-        text-align: center;
+    .features {
+        grid-template-columns: 1fr;
     }
+
+    .section-heading h2 {
+        font-size: 18px;
+    }
+
 }
+
+/* LANDSCAPE MOBILE */
+@media (max-height: 500px) and (orientation: landscape) {
+
+    .hero {
+        min-height: 320px;
+        padding: 20px 5%;
+    }
+
+    .navbar {
+        position: relative;
+    }
+
+}
+
 
 /* 30 SEPARATE FURNITURE PHOTOS IN THREE GROUPS */
 .collection-group { margin: 28px 0 42px; }
