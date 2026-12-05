@@ -1,490 +1,840 @@
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
+
 <head>
-<meta charset="UTF-8" />
-<meta content="UrGaSVW-DaysT0WVhiNTERGCLlnMBJLT8D-TOoAPoko" name="google-site-verification"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport">
-<title>Khushwant Furniture | Best Furniture in Surat</title>
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-<script src="https://cdn.tailwindcss.com"></script>
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
-<link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
-<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
-<script>
-tailwind.config={theme:{extend:{fontFamily:{sans:['Plus Jakarta Sans','sans-serif'],serif:['Playfair Display','serif']},colors:{brand:{cream:'#FAF7F2',sand:'#FDE8D4',wood:'#5C3A21',woodDark:'#382110',gold:'#C59B27',charcoal:'#1C1917'}}}}};
-</script>
-<style>
-:root{--g1:linear-gradient(135deg,#f97316,#db2777);--g2:linear-gradient(135deg,#7c3aed,#06b6d4);--g3:linear-gradient(135deg,#facc15,#f97316)}
-::-webkit-scrollbar{width:8px;height:8px}::-webkit-scrollbar-track{background:#fff7ed}
-::-webkit-scrollbar-thumb{background:linear-gradient(#f97316,#7c3aed);border-radius:9999px}
-section[id]{scroll-margin-top:128px}
-html,body{overflow-x:clip;max-width:100%}
-#dualStickyHeader{position:sticky;top:0;z-index:60}
-#mobNav{display:flex;gap:8px;overflow-x:auto;padding:8px 12px;background:#fff;border-bottom:1px solid #fed7aa;scrollbar-width:none}
-#mobNav::-webkit-scrollbar{display:none}
-#mobNav a{flex-shrink:0;padding:6px 14px;border-radius:9999px;font-size:12px;font-weight:600;color:#9d174d;background:#fdf2f8;border:1px solid #fbcfe8;white-space:nowrap}
-@media(min-width:1280px){#mobNav{display:none}}
-@media(max-width:640px){section[id]{scroll-margin-top:120px}.max-w-7xl{max-width:100%}}
-img{max-width:100%}
-body{background:linear-gradient(180deg,#fff7ed 0%,#fdf4ff 45%,#ecfeff 100%)}
-#topbar{background:linear-gradient(90deg,#7c2d12,#be185d,#6d28d9)}
-#hero{position:relative;overflow:hidden;background:linear-gradient(120deg,#fff1e6,#fce7f3 50%,#e0f2fe)}
-#hero::before,#hero::after{content:"";position:absolute;border-radius:50%;filter:blur(70px);opacity:.45;animation:floaty 9s ease-in-out infinite;pointer-events:none}
-#hero::before{width:320px;height:320px;background:#fb923c;top:-80px;left:-60px}
-#hero::after{width:360px;height:360px;background:#a78bfa;bottom:-120px;right:-80px;animation-delay:-4s}
-#hero>*{position:relative;z-index:1}
-@keyframes floaty{50%{transform:translate(30px,25px) scale(1.1)}}
-.grad-text{background:linear-gradient(90deg,#f97316,#db2777,#7c3aed);-webkit-background-clip:text;background-clip:text;color:transparent}
-#lookbook{background:linear-gradient(135deg,#fef3c7,#fce7f3,#e0e7ff)}
-#custom-order{background:linear-gradient(135deg,#3b0764,#9d174d 55%,#7c2d12)}
-footer{background:linear-gradient(90deg,#1e1b4b,#4a044e,#431407)}
-.btn-wood{background-image:var(--g1);color:#fff}
-.btn-wa{background-image:linear-gradient(135deg,#22c55e,#059669);color:#fff}
-.btn-wa:hover,.btn-wood:hover{filter:brightness(1.08)}
-.cat-btn{transition:.25s;white-space:nowrap}
-.cat-btn:hover{transform:translateY(-2px)}
-.cat-on{background-image:var(--g1)!important;color:#fff!important;box-shadow:0 6px 16px -4px rgba(219,39,119,.5)}
-.cat-off{background:#fff;color:#44403c;border:1px solid #e7e5e4}
-#productGrid article{position:relative;transition:transform .35s,box-shadow .35s}
-#productGrid article::before{content:"";position:absolute;inset:0 0 auto 0;height:4px;background:var(--g1);z-index:2}
-#productGrid article:nth-child(3n+2)::before{background:var(--g2)}
-#productGrid article:nth-child(3n)::before{background:var(--g3)}
-#productGrid article:hover{transform:translateY(-8px);box-shadow:0 22px 40px -12px rgba(124,58,237,.35)}
-#kfProgress{position:fixed;top:0;left:0;height:4px;width:0;background:linear-gradient(90deg,#f97316,#db2777,#7c3aed,#06b6d4);z-index:100}
-#kfTop{position:fixed;bottom:88px;right:20px;width:44px;height:44px;border-radius:50%;border:0;color:#fff;background:var(--g2);box-shadow:0 8px 20px rgba(0,0,0,.25);z-index:40;opacity:0;pointer-events:none;transition:.3s}
-#kfTop.show{opacity:1;pointer-events:auto}
-@media(max-width:640px){
-#categoryTabs{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px;width:100%;scrollbar-width:none}
-#categoryTabs::-webkit-scrollbar{display:none}
-.cat-btn{flex-shrink:0}
-h1{font-size:2rem!important}
-#productModal>div{max-height:92vh;overflow-y:auto}
-#topbar p{font-size:11px}
-}
-</style>
+  <meta charset="UTF-8" />
+  <meta content="UrGaSVW-DaysT0WVhiNTERGCLlnMBJLT8D-TOoAPoko" name="google-site-verification" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Khushwant Furniture | Best Furniture in Surat</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    tailwind.config = { theme: { extend: { fontFamily: { sans: ['Plus Jakarta Sans', 'sans-serif'], serif: ['Playfair Display', 'serif'] }, colors: { brand: { cream: '#FAF7F2', sand: '#FDE8D4', wood: '#5C3A21', woodDark: '#382110', gold: '#C59B27', charcoal: '#1C1917' } } } } };
+  </script>
+  <style>
+    :root {
+      --g1: linear-gradient(135deg, #f97316, #db2777);
+      --g2: linear-gradient(135deg, #7c3aed, #06b6d4);
+      --g3: linear-gradient(135deg, #facc15, #f97316)
+    }
+
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px
+    }
+
+    ::-webkit-scrollbar-track {
+      background: #fff7ed
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: linear-gradient(#f97316, #7c3aed);
+      border-radius: 9999px
+    }
+
+    section[id] {
+      scroll-margin-top: 128px
+    }
+
+    html,
+    body {
+      overflow-x: clip;
+      max-width: 100%
+    }
+
+    #dualStickyHeader {
+      position: sticky;
+      top: 0;
+      z-index: 60
+    }
+
+    #mobNav {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding: 8px 12px;
+      background: #fff;
+      border-bottom: 1px solid #fed7aa;
+      scrollbar-width: none
+    }
+
+    #mobNav::-webkit-scrollbar {
+      display: none
+    }
+
+    #mobNav a {
+      flex-shrink: 0;
+      padding: 6px 14px;
+      border-radius: 9999px;
+      font-size: 12px;
+      font-weight: 600;
+      color: #9d174d;
+      background: #fdf2f8;
+      border: 1px solid #fbcfe8;
+      white-space: nowrap
+    }
+
+    @media(min-width:1280px) {
+      #mobNav {
+        display: none
+      }
+    }
+
+    @media(max-width:640px) {
+      section[id] {
+        scroll-margin-top: 120px
+      }
+
+      .max-w-7xl {
+        max-width: 100%
+      }
+    }
+
+    img {
+      max-width: 100%
+    }
+
+    body {
+      background: linear-gradient(180deg, #fff7ed 0%, #fdf4ff 45%, #ecfeff 100%)
+    }
+
+    #topbar {
+      background: linear-gradient(90deg, #7c2d12, #be185d, #6d28d9)
+    }
+
+    #hero {
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(120deg, #fff1e6, #fce7f3 50%, #e0f2fe)
+    }
+
+    #hero::before,
+    #hero::after {
+      content: "";
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(70px);
+      opacity: .45;
+      animation: floaty 9s ease-in-out infinite;
+      pointer-events: none
+    }
+
+    #hero::before {
+      width: 320px;
+      height: 320px;
+      background: #fb923c;
+      top: -80px;
+      left: -60px
+    }
+
+    #hero::after {
+      width: 360px;
+      height: 360px;
+      background: #a78bfa;
+      bottom: -120px;
+      right: -80px;
+      animation-delay: -4s
+    }
+
+    #hero>* {
+      position: relative;
+      z-index: 1
+    }
+
+    @keyframes floaty {
+      50% {
+        transform: translate(30px, 25px) scale(1.1)
+      }
+    }
+
+    .grad-text {
+      background: linear-gradient(90deg, #f97316, #db2777, #7c3aed);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent
+    }
+
+    #lookbook {
+      background: linear-gradient(135deg, #fef3c7, #fce7f3, #e0e7ff)
+    }
+
+    #custom-order {
+      background: linear-gradient(135deg, #3b0764, #9d174d 55%, #7c2d12)
+    }
+
+    footer {
+      background: linear-gradient(90deg, #1e1b4b, #4a044e, #431407)
+    }
+
+    .btn-wood {
+      background-image: var(--g1);
+      color: #fff
+    }
+
+    .btn-wa {
+      background-image: linear-gradient(135deg, #22c55e, #059669);
+      color: #fff
+    }
+
+    .btn-wa:hover,
+    .btn-wood:hover {
+      filter: brightness(1.08)
+    }
+
+    .cat-btn {
+      transition: .25s;
+      white-space: nowrap
+    }
+
+    .cat-btn:hover {
+      transform: translateY(-2px)
+    }
+
+    .cat-on {
+      background-image: var(--g1) !important;
+      color: #fff !important;
+      box-shadow: 0 6px 16px -4px rgba(219, 39, 119, .5)
+    }
+
+    .cat-off {
+      background: #fff;
+      color: #44403c;
+      border: 1px solid #e7e5e4
+    }
+
+    #productGrid article {
+      position: relative;
+      transition: transform .35s, box-shadow .35s
+    }
+
+    #productGrid article::before {
+      content: "";
+      position: absolute;
+      inset: 0 0 auto 0;
+      height: 4px;
+      background: var(--g1);
+      z-index: 2
+    }
+
+    #productGrid article:nth-child(3n+2)::before {
+      background: var(--g2)
+    }
+
+    #productGrid article:nth-child(3n)::before {
+      background: var(--g3)
+    }
+
+    #productGrid article:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 22px 40px -12px rgba(124, 58, 237, .35)
+    }
+
+    #kfProgress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 4px;
+      width: 0;
+      background: linear-gradient(90deg, #f97316, #db2777, #7c3aed, #06b6d4);
+      z-index: 100
+    }
+
+    #kfTop {
+      position: fixed;
+      bottom: 88px;
+      right: 20px;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 0;
+      color: #fff;
+      background: var(--g2);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, .25);
+      z-index: 40;
+      opacity: 0;
+      pointer-events: none;
+      transition: .3s
+    }
+
+    #kfTop.show {
+      opacity: 1;
+      pointer-events: auto
+    }
+
+    @media(max-width:640px) {
+      #categoryTabs {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        padding-bottom: 6px;
+        width: 100%;
+        scrollbar-width: none
+      }
+
+      #categoryTabs::-webkit-scrollbar {
+        display: none
+      }
+
+      .cat-btn {
+        flex-shrink: 0
+      }
+
+      h1 {
+        font-size: 2rem !important
+      }
+
+      #productModal>div {
+        max-height: 92vh;
+        overflow-y: auto
+      }
+
+      #topbar p {
+        font-size: 11px
+      }
+    }
+  </style>
 </head>
+
 <body class="text-brand-charcoal font-sans antialiased selection:bg-pink-600 selection:text-white">
 
-<div id="dualStickyHeader" class="sticky top-0 z-50 transition-shadow duration-300">
-  <div id="topbar" class="text-brand-cream text-xs sm:text-sm py-2 px-4">
-    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-1 text-center">
-      <p class="tracking-wide hidden sm:block"><i class="fa-solid fa-crown text-yellow-300 mr-1.5"></i>54 Studio-Photographed Solid Wood Designs • Custom Quote on Inquiry</p>
-      <div class="flex items-center justify-center gap-3 sm:gap-4 font-semibold">
-        <a href="tel:+916350379699" class="hover:text-yellow-300 transition flex items-center gap-1.5"><i class="fa-solid fa-phone text-yellow-300"></i> +91 63503 79699</a>
-        <span class="opacity-40">|</span>
-        <a href="https://wa.me/916350379699?text=Namaste%20Khushwant%20Furniture!%20Please%20share%20your%20furniture%20catalog%20and%20custom%20quotes." target="_blank" rel="noopener noreferrer" class="hover:text-green-300 transition flex items-center gap-1.5"><i class="fa-brands fa-whatsapp text-green-300 text-base"></i> WhatsApp Desk</a>
-      </div>
-    </div>
-  </div>
-  <header class="bg-white/95 backdrop-blur-md border-b border-orange-100">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex justify-between items-center h-16 sm:h-20">
-        <a href="#" class="flex items-center gap-3 group">
-          <div class="w-11 h-11 rounded-xl btn-wood flex items-center justify-center text-yellow-200 shadow-md group-hover:rotate-6 transition"><i class="fa-solid fa-couch text-xl"></i></div>
-          <div>
-            <span class="font-serif text-xl sm:text-2xl font-bold grad-text tracking-tight block leading-none">Khushwant</span>
-            <span class="text-[11px] uppercase tracking-[0.25em] text-brand-gold font-semibold block mt-0.5">Furniture Studio</span>
-          </div>
-        </a>
-        <nav id="deskNav" class="hidden xl:flex items-center gap-5 text-sm font-medium text-stone-700"></nav>
-        <div class="flex items-center gap-2 sm:gap-3">
-          <button type="button" onclick="toggleShortlistDrawer(true)" class="inline-flex items-center gap-2 px-3.5 py-2.5 rounded-xl bg-orange-50 hover:bg-orange-100 border border-orange-200 text-brand-woodDark text-sm font-semibold transition">
-            <i class="fa-solid fa-bookmark text-pink-600"></i><span class="hidden sm:inline">Shortlist</span>
-            <span id="shortlistBadge" class="inline-flex items-center justify-center min-w-[22px] h-[22px] px-1.5 rounded-full btn-wood text-xs font-bold">0</span>
-          </button>
-          <a href="https://wa.me/916350379699?text=Namaste%20Khushwant%20Furniture!%20I%20would%20like%20to%20request%20a%20custom%20quote." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl btn-wa text-sm font-semibold shadow-sm transition">
-            <i class="fa-brands fa-whatsapp text-lg"></i><span class="hidden md:inline">+91 6350379699</span>
-          </a>
+  <div id="dualStickyHeader" class="sticky top-0 z-50 transition-shadow duration-300">
+    <div id="topbar" class="text-brand-cream text-xs sm:text-sm py-2 px-4">
+      <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-1 text-center">
+        <p class="tracking-wide hidden sm:block"><i class="fa-solid fa-crown text-yellow-300 mr-1.5"></i>54
+          Studio-Photographed Solid Wood Designs • Custom Quote on Inquiry</p>
+        <div class="flex items-center justify-center gap-3 sm:gap-4 font-semibold">
+          <a href="tel:+916350379699" class="hover:text-yellow-300 transition flex items-center gap-1.5"><i
+              class="fa-solid fa-phone text-yellow-300"></i> +91 63503 79699</a>
+          <span class="opacity-40">|</span>
+          <a href="https://wa.me/916350379699?text=Namaste%20Khushwant%20Furniture!%20Please%20share%20your%20furniture%20catalog%20and%20custom%20quotes."
+            target="_blank" rel="noopener noreferrer"
+            class="hover:text-green-300 transition flex items-center gap-1.5"><i
+              class="fa-brands fa-whatsapp text-green-300 text-base"></i> WhatsApp Desk</a>
         </div>
       </div>
     </div>
-  </header>
-  <nav id="mobNav" aria-label="Categories"></nav>
-</div>
-
-<section id="hero" class="border-b border-orange-100">
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
-    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
-      <div class="lg:col-span-6 space-y-6" data-aos="fade-right">
-        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-pink-200 text-pink-700 text-xs font-semibold tracking-wide">
-          <span class="w-2 h-2 rounded-full bg-pink-500 animate-pulse"></span>SEASONED SHEESHAM &amp; BURMA TEAK • BESPOKE WOODCRAFT
-        </div>
-        <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold leading-[1.12]">Timeless Solid Wood by <span class="grad-text italic">Khushwant Furniture</span></h1>
-        <p class="text-stone-600 text-base sm:text-lg leading-relaxed max-w-xl">Browse 54 handcrafted furniture designs built to your exact room measurements. Customize wood polish shades, bookmark your favorites, and request a personalized factory quote directly on WhatsApp.</p>
-        <div class="bg-white/90 border border-orange-100 rounded-2xl p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 shadow-md">
-          <div>
-            <p class="text-xs uppercase tracking-wider text-stone-500 font-semibold">Showroom &amp; Custom Quote Line</p>
-            <p class="text-xl sm:text-2xl font-bold grad-text tracking-tight mt-0.5">+91 63503 79699</p>
-          </div>
-          <div class="flex flex-wrap gap-2.5">
-            <a href="https://wa.me/916350379699?text=Namaste%20Khushwant%20Furniture!%20Please%20share%20details%20and%20custom%20quotations." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl btn-wa text-sm font-semibold shadow transition"><i class="fa-brands fa-whatsapp text-lg"></i> Get Quote on WhatsApp</a>
-            <a href="#catalog" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl btn-wood text-sm font-semibold shadow transition"><span>Explore 54 Designs</span><i class="fa-solid fa-arrow-down"></i></a>
-          </div>
-        </div>
-        <div class="grid grid-cols-3 gap-4 pt-2 border-t border-pink-200">
-          <div><p class="font-serif text-2xl font-bold text-orange-600">54+</p><p class="text-xs text-stone-600">Studio Designs</p></div>
-          <div><p class="font-serif text-2xl font-bold text-pink-600">5 Polishes</p><p class="text-xs text-stone-600">Teak, Walnut &amp; Oak</p></div>
-          <div><p class="font-serif text-2xl font-bold text-violet-600">100%</p><p class="text-xs text-stone-600">Kiln-Dried Timber</p></div>
-        </div>
-      </div>
-      <div class="lg:col-span-6" data-aos="zoom-in">
-        <div class="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white aspect-[4/3] bg-stone-200 group">
-          <img id="heroImg" src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1000&q=80" alt="Khushwant Furniture Luxury Living Room" onerror="applySvgFallback(this,'Signature Living Collection','Living Room')" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
-          <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/15 to-transparent"></div>
-          <div class="absolute bottom-5 left-5 right-5 flex items-end justify-between gap-3 text-white">
+    <header class="bg-white/95 backdrop-blur-md border-b border-orange-100">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center h-16 sm:h-20">
+          <a href="#" class="flex items-center gap-3 group">
+            <div
+              class="w-11 h-11 rounded-xl btn-wood flex items-center justify-center text-yellow-200 shadow-md group-hover:rotate-6 transition">
+              <i class="fa-solid fa-couch text-xl"></i></div>
             <div>
-              <span class="px-3 py-1 rounded-full btn-wood text-xs font-bold uppercase tracking-wider">Studio Spotlight</span>
-              <h2 id="heroTitle" class="font-serif text-xl sm:text-2xl font-bold mt-2">Royal Sheesham &amp; Teak Living</h2>
+              <span
+                class="font-serif text-xl sm:text-2xl font-bold grad-text tracking-tight block leading-none">Khushwant</span>
+              <span class="text-[11px] uppercase tracking-[0.25em] text-brand-gold font-semibold block mt-0.5">Furniture
+                Studio</span>
             </div>
-            <div class="flex items-center gap-2">
-              <button type="button" onclick="cycleHero(-1)" class="w-9 h-9 rounded-full bg-white/25 hover:bg-white/40 backdrop-blur-md flex items-center justify-center transition" aria-label="Previous slide"><i class="fa-solid fa-chevron-left text-xs"></i></button>
-              <button type="button" onclick="cycleHero(1)" class="w-9 h-9 rounded-full bg-white/25 hover:bg-white/40 backdrop-blur-md flex items-center justify-center transition" aria-label="Next slide"><i class="fa-solid fa-chevron-right text-xs"></i></button>
+          </a>
+          <nav id="deskNav" class="hidden xl:flex items-center gap-5 text-sm font-medium text-stone-700"></nav>
+          <div class="flex items-center gap-2 sm:gap-3">
+            <button type="button" onclick="toggleShortlistDrawer(true)"
+              class="inline-flex items-center gap-2 px-3.5 py-2.5 rounded-xl bg-orange-50 hover:bg-orange-100 border border-orange-200 text-brand-woodDark text-sm font-semibold transition">
+              <i class="fa-solid fa-bookmark text-pink-600"></i><span class="hidden sm:inline">Shortlist</span>
+              <span id="shortlistBadge"
+                class="inline-flex items-center justify-center min-w-[22px] h-[22px] px-1.5 rounded-full btn-wood text-xs font-bold">0</span>
+            </button>
+            <a href="https://wa.me/916350379699?text=Namaste%20Khushwant%20Furniture!%20I%20would%20like%20to%20request%20a%20custom%20quote."
+              target="_blank" rel="noopener noreferrer"
+              class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl btn-wa text-sm font-semibold shadow-sm transition">
+              <i class="fa-brands fa-whatsapp text-lg"></i><span class="hidden md:inline">+91 6350379699</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </header>
+    <nav id="mobNav" aria-label="Categories"></nav>
+  </div>
+
+  <section id="hero" class="border-b border-orange-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-6 space-y-6" data-aos="fade-right">
+          <div
+            class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-pink-200 text-pink-700 text-xs font-semibold tracking-wide">
+            <span class="w-2 h-2 rounded-full bg-pink-500 animate-pulse"></span>SEASONED SHEESHAM &amp; BURMA TEAK •
+            BESPOKE WOODCRAFT
+          </div>
+          <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold leading-[1.12]">Timeless Solid Wood by <span
+              class="grad-text italic">Khushwant Furniture</span></h1>
+          <p class="text-stone-600 text-base sm:text-lg leading-relaxed max-w-xl">Browse 54 handcrafted furniture
+            designs built to your exact room measurements. Customize wood polish shades, bookmark your favorites, and
+            request a personalized factory quote directly on WhatsApp.</p>
+          <div
+            class="bg-white/90 border border-orange-100 rounded-2xl p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 shadow-md">
+            <div>
+              <p class="text-xs uppercase tracking-wider text-stone-500 font-semibold">Showroom &amp; Custom Quote Line
+              </p>
+              <p class="text-xl sm:text-2xl font-bold grad-text tracking-tight mt-0.5">+91 63503 79699</p>
+            </div>
+            <div class="flex flex-wrap gap-2.5">
+              <a href="https://wa.me/916350379699?text=Namaste%20Khushwant%20Furniture!%20Please%20share%20details%20and%20custom%20quotations."
+                target="_blank" rel="noopener noreferrer"
+                class="inline-flex items-center gap-2 px-5 py-3 rounded-xl btn-wa text-sm font-semibold shadow transition"><i
+                  class="fa-brands fa-whatsapp text-lg"></i> Get Quote on WhatsApp</a>
+              <a href="#catalog"
+                class="inline-flex items-center gap-2 px-5 py-3 rounded-xl btn-wood text-sm font-semibold shadow transition"><span>Explore
+                  54 Designs</span><i class="fa-solid fa-arrow-down"></i></a>
+            </div>
+          </div>
+          <div class="grid grid-cols-3 gap-4 pt-2 border-t border-pink-200">
+            <div>
+              <p class="font-serif text-2xl font-bold text-orange-600">54+</p>
+              <p class="text-xs text-stone-600">Studio Designs</p>
+            </div>
+            <div>
+              <p class="font-serif text-2xl font-bold text-pink-600">5 Polishes</p>
+              <p class="text-xs text-stone-600">Teak, Walnut &amp; Oak</p>
+            </div>
+            <div>
+              <p class="font-serif text-2xl font-bold text-violet-600">100%</p>
+              <p class="text-xs text-stone-600">Kiln-Dried Timber</p>
+            </div>
+          </div>
+        </div>
+        <div class="lg:col-span-6" data-aos="zoom-in">
+          <div
+            class="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white aspect-[4/3] bg-stone-200 group">
+            <img id="heroImg"
+              src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1000&q=80"
+              alt="Khushwant Furniture Luxury Living Room"
+              onerror="applySvgFallback(this,'Signature Living Collection','Living Room')"
+              class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/15 to-transparent"></div>
+            <div class="absolute bottom-5 left-5 right-5 flex items-end justify-between gap-3 text-white">
+              <div>
+                <span class="px-3 py-1 rounded-full btn-wood text-xs font-bold uppercase tracking-wider">Studio
+                  Spotlight</span>
+                <h2 id="heroTitle" class="font-serif text-xl sm:text-2xl font-bold mt-2">Royal Sheesham &amp; Teak
+                  Living</h2>
+              </div>
+              <div class="flex items-center gap-2">
+                <button type="button" onclick="cycleHero(-1)"
+                  class="w-9 h-9 rounded-full bg-white/25 hover:bg-white/40 backdrop-blur-md flex items-center justify-center transition"
+                  aria-label="Previous slide"><i class="fa-solid fa-chevron-left text-xs"></i></button>
+                <button type="button" onclick="cycleHero(1)"
+                  class="w-9 h-9 rounded-full bg-white/25 hover:bg-white/40 backdrop-blur-md flex items-center justify-center transition"
+                  aria-label="Next slide"><i class="fa-solid fa-chevron-right text-xs"></i></button>
+              </div>
             </div>
           </div>
         </div>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<section id="catalog" class="py-14 sm:py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-  <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8" data-aos="fade-up">
-    <div>
-      <span class="text-xs font-bold uppercase tracking-[0.2em] text-pink-600">54-Piece Handcrafted Studio Catalog</span>
-      <h2 class="font-serif text-3xl sm:text-4xl font-bold mt-1">Explore Khushwant Furniture Gallery</h2>
-      <p class="text-stone-600 text-sm sm:text-base mt-2 max-w-2xl">Custom-built to order with zero fixed rates. Preview wood polish shades or request a personalized quotation on WhatsApp (<strong>+91 6350379699</strong>).</p>
-    </div>
-    <div class="flex flex-col sm:flex-row gap-3 w-full lg:w-auto">
-      <div class="relative w-full sm:w-64">
-        <i class="fa-solid fa-magnifying-glass absolute left-4 top-1/2 -translate-y-1/2 text-stone-400"></i>
-        <input type="text" id="searchInput" oninput="filterCatalog()" placeholder="Search sofa, bed, mandir, jhula..." class="w-full pl-11 pr-4 py-3 rounded-xl bg-white border border-stone-300 text-sm focus:outline-none focus:border-pink-500 shadow-sm" />
-      </div>
-      <select id="woodFilter" onchange="filterCatalog()" aria-label="Filter by wood type" class="px-4 py-3 rounded-xl bg-white border border-stone-300 text-sm font-medium text-stone-700 focus:outline-none focus:border-pink-500 shadow-sm">
-        <option value="All">All Timber Types</option>
-        <option value="Sheesham">Solid Sheesham</option>
-        <option value="Teak">Burma / Seasoned Teak</option>
-        <option value="Acacia">Acacia Hardwood</option>
-        <option value="Rattan">Cane &amp; Rattan</option>
-      </select>
-    </div>
-  </div>
-  <div class="flex flex-wrap items-center justify-between gap-4 pb-6 border-b border-orange-200 mb-8">
-    <div id="categoryTabs" class="flex flex-wrap gap-2"></div>
-    <span class="text-sm text-stone-600 font-medium">Showing <span id="visibleCount" class="font-bold text-pink-600">54</span> designs</span>
-  </div>
-  <div id="productGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6"></div>
-  <div id="emptyState" class="hidden text-center py-16 bg-white rounded-3xl border border-stone-200 mt-6">
-    <i class="fa-solid fa-couch text-4xl text-stone-300 mb-3"></i>
-    <h3 class="font-serif text-xl font-bold text-stone-800">No matching design found</h3>
-    <p class="text-stone-500 text-sm mt-1">Reset filters to view all 54 solid wood designs.</p>
-    <button type="button" onclick="resetFilters()" class="mt-4 px-5 py-2.5 rounded-xl btn-wood text-sm font-semibold transition">Reset All Filters</button>
-  </div>
-</section>
-
-<section id="gallery" class="py-14 sm:py-20" style="background:linear-gradient(135deg,#fff7ed,#fef3c7 55%,#fce7f3)">
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="flex items-center justify-center gap-3 sm:gap-4 mb-10" data-aos="fade-up">
-      <span class="h-0.5 w-8 sm:w-16 rounded" style="background:var(--g1)"></span>
-      <h2 class="font-serif text-3xl sm:text-4xl font-bold grad-text text-center">Our Gallery</h2>
-      <span class="h-0.5 w-8 sm:w-16 rounded" style="background:var(--g1)"></span>
-    </div>
-    <div id="galleryGrid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 sm:gap-5"></div>
-  </div>
-</section>
-
-<section id="lookbook" class="py-16 border-y border-orange-200">
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10" data-aos="fade-up">
+  <section id="catalog" class="py-14 sm:py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8" data-aos="fade-up">
       <div>
-        <span class="text-xs font-bold uppercase tracking-[0.2em] text-violet-600">Turnkey Interior Installations</span>
-        <h2 class="font-serif text-3xl sm:text-4xl font-bold mt-1">6-Room Studio Lookbook</h2>
+        <span class="text-xs font-bold uppercase tracking-[0.2em] text-pink-600">54-Piece Handcrafted Studio
+          Catalog</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold mt-1">Explore Khushwant Furniture Gallery</h2>
+        <p class="text-stone-600 text-sm sm:text-base mt-2 max-w-2xl">Custom-built to order with zero fixed rates.
+          Preview wood polish shades or request a personalized quotation on WhatsApp (<strong>+91 6350379699</strong>).
+        </p>
       </div>
-      <p class="text-sm text-stone-600 max-w-md">Click any room showcase below to inspect full-screen interior styling.</p>
-    </div>
-    <div id="lookbookGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
-  </div>
-</section>
-
-<section id="custom-order" class="py-16 text-brand-cream">
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
-      <div class="lg:col-span-6 space-y-6" data-aos="fade-right">
-        <span class="inline-block px-3.5 py-1 rounded-full bg-yellow-400/20 text-yellow-300 text-xs font-bold uppercase tracking-widest border border-yellow-300/30">Made-to-Order Carpentry Studio</span>
-        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white leading-tight">Custom Dimensions, Polish Shades &amp; Complete Home Furnishing</h2>
-        <p class="text-stone-200 text-base leading-relaxed">Every design at <strong class="text-white">Khushwant Furniture</strong> is crafted to your exact dimensions and chosen finish—Royal Teak, Dark Walnut, Natural Sheesham, Golden Oak, or Matte Espresso.</p>
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-          <div class="bg-white/10 border border-white/20 rounded-2xl p-4"><i class="fa-solid fa-compass-drafting text-yellow-300 text-xl mb-2"></i><h4 class="font-semibold text-white text-sm">Custom Size &amp; Upholstery</h4><p class="text-xs text-stone-200 mt-1">Share your wall size or photo on WhatsApp for tailored carpentry.</p></div>
-          <div class="bg-white/10 border border-white/20 rounded-2xl p-4"><i class="fa-solid fa-truck-ramp-box text-yellow-300 text-xl mb-2"></i><h4 class="font-semibold text-white text-sm">Safe Pan-India Delivery</h4><p class="text-xs text-stone-200 mt-1">Multi-layer protective packaging with doorstep delivery support.</p></div>
+      <div class="flex flex-col sm:flex-row gap-3 w-full lg:w-auto">
+        <div class="relative w-full sm:w-64">
+          <i class="fa-solid fa-magnifying-glass absolute left-4 top-1/2 -translate-y-1/2 text-stone-400"></i>
+          <input type="text" id="searchInput" oninput="filterCatalog()" placeholder="Search sofa, bed, mandir, jhula..."
+            class="w-full pl-11 pr-4 py-3 rounded-xl bg-white border border-stone-300 text-sm focus:outline-none focus:border-pink-500 shadow-sm" />
         </div>
-        <div class="pt-2 flex flex-wrap items-center gap-4">
-          <a href="tel:+916350379699" class="inline-flex items-center gap-3 px-5 py-3 rounded-xl bg-yellow-400 text-brand-charcoal font-bold text-sm hover:brightness-110 transition"><i class="fa-solid fa-phone"></i> Call +91 63503 79699</a>
-          <span class="text-xs text-stone-200">Direct Studio Desk • 9:30 AM – 8:30 PM</span>
-        </div>
-      </div>
-      <div class="lg:col-span-6" data-aos="fade-left">
-        <div class="bg-white text-brand-charcoal rounded-3xl p-6 sm:p-8 shadow-2xl">
-          <h3 class="font-serif text-2xl font-bold grad-text">Request Custom Quote on WhatsApp</h3>
-          <p class="text-stone-500 text-sm mt-1">Get a direct factory quote on <strong>+91 6350379699</strong> based on your wood &amp; dimension requirements.</p>
-          <form onsubmit="sendCustomWhatsApp(event)" class="mt-6 space-y-4">
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-              <div><label class="block text-xs font-semibold uppercase tracking-wider text-stone-600 mb-1.5">Your Name *</label><input type="text" id="custName" required placeholder="e.g. Rajesh Sharma" class="w-full px-4 py-3 rounded-xl border border-stone-300 text-sm focus:outline-none focus:border-pink-500" /></div>
-              <div><label class="block text-xs font-semibold uppercase tracking-wider text-stone-600 mb-1.5">City *</label><input type="text" id="custCity" required placeholder="e.g. Ahmedabad / Jaipur" class="w-full px-4 py-3 rounded-xl border border-stone-300 text-sm focus:outline-none focus:border-pink-500" /></div>
-            </div>
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-              <div>
-                <label class="block text-xs font-semibold uppercase tracking-wider text-stone-600 mb-1.5">Category</label>
-                <select id="custCategory" class="w-full px-4 py-3 rounded-xl border border-stone-300 text-sm bg-white focus:outline-none focus:border-pink-500">
-                  <option value="Living Room Sofa & Center Table">Living Room Sofa &amp; Table</option>
-                  <option value="Bedroom King/Queen Bed">Bedroom King / Queen Bed</option>
-                  <option value="Dining Set & Crockery Unit">Dining Set &amp; Crockery Unit</option>
-                  <option value="Wardrobes & Storage">Wardrobes &amp; Storage</option>
-                  <option value="Study & Office Furniture">Study &amp; Office Furniture</option>
-                  <option value="Mandir & Decor">Mandir &amp; Decor</option>
-                  <option value="Outdoor & Carved Jhula">Outdoor &amp; Carved Jhula</option>
-                  <option value="Full Home Package">Full Home Package</option>
-                </select>
-              </div>
-              <div>
-                <label class="block text-xs font-semibold uppercase tracking-wider text-stone-600 mb-1.5">Preferred Polish</label>
-                <select id="custFinish" class="w-full px-4 py-3 rounded-xl border border-stone-300 text-sm bg-white focus:outline-none focus:border-pink-500">
-                  <option value="Royal Honey Teak">Royal Honey Teak</option>
-                  <option value="Rich Dark Walnut">Rich Dark Walnut</option>
-                  <option value="Natural Sheesham Grain">Natural Sheesham Grain</option>
-                  <option value="Warm Golden Oak">Warm Golden Oak</option>
-                  <option value="Matte Espresso">Matte Espresso</option>
-                </select>
-              </div>
-            </div>
-            <div><label class="block text-xs font-semibold uppercase tracking-wider text-stone-600 mb-1.5">Design Code or Room Size Notes</label><textarea id="custNotes" rows="3" placeholder="Mention design codes (e.g. KF-01, KF-11) or room measurements..." class="w-full px-4 py-3 rounded-xl border border-stone-300 text-sm focus:outline-none focus:border-pink-500"></textarea></div>
-            <button type="submit" class="w-full py-3.5 px-6 rounded-xl btn-wa font-bold text-sm sm:text-base flex items-center justify-center gap-2.5 shadow-lg transition"><i class="fa-brands fa-whatsapp text-xl"></i><span>Send Quote Inquiry to +91 6350379699</span></button>
-          </form>
-        </div>
+        <select id="woodFilter" onchange="filterCatalog()" aria-label="Filter by wood type"
+          class="px-4 py-3 rounded-xl bg-white border border-stone-300 text-sm font-medium text-stone-700 focus:outline-none focus:border-pink-500 shadow-sm">
+          <option value="All">All Timber Types</option>
+          <option value="Sheesham">Solid Sheesham</option>
+          <option value="Teak">Burma / Seasoned Teak</option>
+          <option value="Acacia">Acacia Hardwood</option>
+          <option value="Rattan">Cane &amp; Rattan</option>
+        </select>
       </div>
     </div>
-  </div>
-</section>
-
-<footer class="text-stone-300 py-12">
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-6 text-center sm:text-left">
-    <div><span class="font-serif text-2xl font-bold text-white block">Khushwant Furniture</span><span class="text-xs text-stone-400">54 Handcrafted Solid Wood Designs • Custom Quote on Inquiry</span></div>
-    <div class="flex flex-wrap justify-center gap-4 text-sm font-semibold">
-      <a href="tel:+916350379699" class="text-yellow-300 hover:underline"><i class="fa-solid fa-phone mr-1.5"></i>+91 63503 79699</a>
-      <a href="https://wa.me/916350379699" target="_blank" rel="noopener noreferrer" class="text-green-400 hover:underline"><i class="fa-brands fa-whatsapp mr-1.5"></i>WhatsApp Catalog</a>
+    <div class="flex flex-wrap items-center justify-between gap-4 pb-6 border-b border-orange-200 mb-8">
+      <div id="categoryTabs" class="flex flex-wrap gap-2"></div>
+      <span class="text-sm text-stone-600 font-medium">Showing <span id="visibleCount"
+          class="font-bold text-pink-600">54</span> designs</span>
     </div>
-  </div>
-</footer>
+    <div id="productGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6"></div>
+    <div id="emptyState" class="hidden text-center py-16 bg-white rounded-3xl border border-stone-200 mt-6">
+      <i class="fa-solid fa-couch text-4xl text-stone-300 mb-3"></i>
+      <h3 class="font-serif text-xl font-bold text-stone-800">No matching design found</h3>
+      <p class="text-stone-500 text-sm mt-1">Reset filters to view all 54 solid wood designs.</p>
+      <button type="button" onclick="resetFilters()"
+        class="mt-4 px-5 py-2.5 rounded-xl btn-wood text-sm font-semibold transition">Reset All Filters</button>
+    </div>
+  </section>
 
-<a href="https://wa.me/916350379699?text=Namaste%20Khushwant%20Furniture!%20I%20would%20like%20to%20request%20a%20quote." target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" class="fixed bottom-5 right-5 z-40 w-14 h-14 rounded-full btn-wa shadow-2xl flex items-center justify-center text-2xl transition hover:scale-110"><i class="fa-brands fa-whatsapp"></i></a>
-
-<div id="productModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/70 backdrop-blur-sm p-4 overflow-y-auto">
-  <div class="bg-white rounded-3xl max-w-3xl w-full overflow-hidden shadow-2xl my-auto">
-    <div class="grid grid-cols-1 md:grid-cols-2">
-      <div class="relative bg-stone-100 aspect-[4/3] md:aspect-auto">
-        <img id="modalImg" src="" alt="Product Preview" class="w-full h-full object-cover" />
-        <span id="modalBadge" class="absolute top-3 left-3 px-3 py-1 rounded-lg bg-brand-charcoal/85 text-white text-xs font-semibold"></span>
+  <section id="gallery" class="py-14 sm:py-20" style="background:linear-gradient(135deg,#fff7ed,#fef3c7 55%,#fce7f3)">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-center gap-3 sm:gap-4 mb-10" data-aos="fade-up">
+        <span class="h-0.5 w-8 sm:w-16 rounded" style="background:var(--g1)"></span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold grad-text text-center">Our Gallery</h2>
+        <span class="h-0.5 w-8 sm:w-16 rounded" style="background:var(--g1)"></span>
       </div>
-      <div class="p-6 sm:p-7 flex flex-col justify-between space-y-5">
+      <div id="galleryGrid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 sm:gap-5"></div>
+    </div>
+  </section>
+
+  <section id="lookbook" class="py-16 border-y border-orange-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10" data-aos="fade-up">
         <div>
-          <div class="flex items-start justify-between gap-2">
-            <span id="modalCode" class="text-xs font-bold uppercase tracking-wider text-pink-600"></span>
-            <button type="button" onclick="closeModal()" class="w-8 h-8 rounded-full bg-stone-100 hover:bg-stone-200 text-stone-600 flex items-center justify-center transition" aria-label="Close modal"><i class="fa-solid fa-xmark"></i></button>
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-violet-600">Turnkey Interior
+            Installations</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold mt-1">6-Room Studio Lookbook</h2>
+        </div>
+        <p class="text-sm text-stone-600 max-w-md">Click any room showcase below to inspect full-screen interior
+          styling.</p>
+      </div>
+      <div id="lookbookGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+    </div>
+  </section>
+
+  <section id="custom-order" class="py-16 text-brand-cream">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-6 space-y-6" data-aos="fade-right">
+          <span
+            class="inline-block px-3.5 py-1 rounded-full bg-yellow-400/20 text-yellow-300 text-xs font-bold uppercase tracking-widest border border-yellow-300/30">Made-to-Order
+            Carpentry Studio</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white leading-tight">Custom Dimensions, Polish
+            Shades &amp; Complete Home Furnishing</h2>
+          <p class="text-stone-200 text-base leading-relaxed">Every design at <strong class="text-white">Khushwant
+              Furniture</strong> is crafted to your exact dimensions and chosen finish—Royal Teak, Dark Walnut, Natural
+            Sheesham, Golden Oak, or Matte Espresso.</p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="bg-white/10 border border-white/20 rounded-2xl p-4"><i
+                class="fa-solid fa-compass-drafting text-yellow-300 text-xl mb-2"></i>
+              <h4 class="font-semibold text-white text-sm">Custom Size &amp; Upholstery</h4>
+              <p class="text-xs text-stone-200 mt-1">Share your wall size or photo on WhatsApp for tailored carpentry.
+              </p>
+            </div>
+            <div class="bg-white/10 border border-white/20 rounded-2xl p-4"><i
+                class="fa-solid fa-truck-ramp-box text-yellow-300 text-xl mb-2"></i>
+              <h4 class="font-semibold text-white text-sm">Safe Pan-India Delivery</h4>
+              <p class="text-xs text-stone-200 mt-1">Multi-layer protective packaging with doorstep delivery support.
+              </p>
+            </div>
           </div>
-          <h3 id="modalTitle" class="font-serif text-2xl font-bold mt-1"></h3>
-          <p id="modalDesc" class="text-xs sm:text-sm text-stone-600 mt-2 leading-relaxed"></p>
-          <div class="mt-4 space-y-1.5 text-xs text-stone-600 bg-orange-50 p-3.5 rounded-2xl border border-orange-100">
-            <p><strong class="text-brand-woodDark">Timber:</strong> <span id="modalMaterial"></span></p>
-            <p><strong class="text-brand-woodDark">Pricing:</strong> Custom Quote on Inquiry (Zero Fixed Rates)</p>
-          </div>
-          <div class="mt-4">
-            <p class="text-xs font-bold uppercase tracking-wider text-stone-500 mb-2">Select Wood Polish: <span id="selectedFinishLabel" class="text-pink-600">Royal Honey Teak</span></p>
-            <div id="finishSwatches" class="flex flex-wrap gap-2"></div>
+          <div class="pt-2 flex flex-wrap items-center gap-4">
+            <a href="tel:+916350379699"
+              class="inline-flex items-center gap-3 px-5 py-3 rounded-xl bg-yellow-400 text-brand-charcoal font-bold text-sm hover:brightness-110 transition"><i
+                class="fa-solid fa-phone"></i> Call +91 63503 79699</a>
+            <span class="text-xs text-stone-200">Direct Studio Desk • 9:30 AM – 8:30 PM</span>
           </div>
         </div>
-        <div class="space-y-2.5 pt-2 border-t border-stone-100">
-          <a id="modalWhatsAppBtn" href="#" target="_blank" rel="noopener noreferrer" class="w-full py-3 px-4 rounded-xl btn-wa text-sm font-bold flex items-center justify-center gap-2 shadow transition"><i class="fa-brands fa-whatsapp text-lg"></i><span>Get Quote on WhatsApp (+91 6350379699)</span></a>
-          <button type="button" id="modalShortlistBtn" class="w-full py-2.5 px-4 rounded-xl border border-stone-300 hover:bg-orange-50 text-brand-woodDark text-xs font-bold flex items-center justify-center gap-2 transition"></button>
+        <div class="lg:col-span-6" data-aos="fade-left">
+          <div class="bg-white text-brand-charcoal rounded-3xl p-6 sm:p-8 shadow-2xl">
+            <h3 class="font-serif text-2xl font-bold grad-text">Request Custom Quote on WhatsApp</h3>
+            <p class="text-stone-500 text-sm mt-1">Get a direct factory quote on <strong>+91 6350379699</strong> based
+              on your wood &amp; dimension requirements.</p>
+            <form onsubmit="sendCustomWhatsApp(event)" class="mt-6 space-y-4">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div><label class="block text-xs font-semibold uppercase tracking-wider text-stone-600 mb-1.5">Your Name
+                    *</label><input type="text" id="custName" required placeholder="e.g. Rajesh Sharma"
+                    class="w-full px-4 py-3 rounded-xl border border-stone-300 text-sm focus:outline-none focus:border-pink-500" />
+                </div>
+                <div><label class="block text-xs font-semibold uppercase tracking-wider text-stone-600 mb-1.5">City
+                    *</label><input type="text" id="custCity" required placeholder="e.g. Ahmedabad / Jaipur"
+                    class="w-full px-4 py-3 rounded-xl border border-stone-300 text-sm focus:outline-none focus:border-pink-500" />
+                </div>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label
+                    class="block text-xs font-semibold uppercase tracking-wider text-stone-600 mb-1.5">Category</label>
+                  <select id="custCategory"
+                    class="w-full px-4 py-3 rounded-xl border border-stone-300 text-sm bg-white focus:outline-none focus:border-pink-500">
+                    <option value="Living Room Sofa & Center Table">Living Room Sofa &amp; Table</option>
+                    <option value="Bedroom King/Queen Bed">Bedroom King / Queen Bed</option>
+                    <option value="Dining Set & Crockery Unit">Dining Set &amp; Crockery Unit</option>
+                    <option value="Wardrobes & Storage">Wardrobes &amp; Storage</option>
+                    <option value="Study & Office Furniture">Study &amp; Office Furniture</option>
+                    <option value="Mandir & Decor">Mandir &amp; Decor</option>
+                    <option value="Outdoor & Carved Jhula">Outdoor &amp; Carved Jhula</option>
+                    <option value="Full Home Package">Full Home Package</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="block text-xs font-semibold uppercase tracking-wider text-stone-600 mb-1.5">Preferred
+                    Polish</label>
+                  <select id="custFinish"
+                    class="w-full px-4 py-3 rounded-xl border border-stone-300 text-sm bg-white focus:outline-none focus:border-pink-500">
+                    <option value="Royal Honey Teak">Royal Honey Teak</option>
+                    <option value="Rich Dark Walnut">Rich Dark Walnut</option>
+                    <option value="Natural Sheesham Grain">Natural Sheesham Grain</option>
+                    <option value="Warm Golden Oak">Warm Golden Oak</option>
+                    <option value="Matte Espresso">Matte Espresso</option>
+                  </select>
+                </div>
+              </div>
+              <div><label class="block text-xs font-semibold uppercase tracking-wider text-stone-600 mb-1.5">Design Code
+                  or Room Size Notes</label><textarea id="custNotes" rows="3"
+                  placeholder="Mention design codes (e.g. KF-01, KF-11) or room measurements..."
+                  class="w-full px-4 py-3 rounded-xl border border-stone-300 text-sm focus:outline-none focus:border-pink-500"></textarea>
+              </div>
+              <button type="submit"
+                class="w-full py-3.5 px-6 rounded-xl btn-wa font-bold text-sm sm:text-base flex items-center justify-center gap-2.5 shadow-lg transition"><i
+                  class="fa-brands fa-whatsapp text-xl"></i><span>Send Quote Inquiry to +91 6350379699</span></button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="text-stone-300 py-12">
+    <div
+      class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-6 text-center sm:text-left">
+      <div><span class="font-serif text-2xl font-bold text-white block">Khushwant Furniture</span><span
+          class="text-xs text-stone-400">54 Handcrafted Solid Wood Designs • Custom Quote on Inquiry</span></div>
+      <div class="flex flex-wrap justify-center gap-4 text-sm font-semibold">
+        <a href="tel:+916350379699" class="text-yellow-300 hover:underline"><i class="fa-solid fa-phone mr-1.5"></i>+91
+          63503 79699</a>
+        <a href="https://wa.me/916350379699" target="_blank" rel="noopener noreferrer"
+          class="text-green-400 hover:underline"><i class="fa-brands fa-whatsapp mr-1.5"></i>WhatsApp Catalog</a>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/916350379699?text=Namaste%20Khushwant%20Furniture!%20I%20would%20like%20to%20request%20a%20quote."
+    target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp"
+    class="fixed bottom-5 right-5 z-40 w-14 h-14 rounded-full btn-wa shadow-2xl flex items-center justify-center text-2xl transition hover:scale-110"><i
+      class="fa-brands fa-whatsapp"></i></a>
+
+  <div id="productModal"
+    class="fixed inset-0 z-50 hidden items-center justify-center bg-black/70 backdrop-blur-sm p-4 overflow-y-auto">
+    <div class="bg-white rounded-3xl max-w-3xl w-full overflow-hidden shadow-2xl my-auto">
+      <div class="grid grid-cols-1 md:grid-cols-2">
+        <div class="relative bg-stone-100 aspect-[4/3] md:aspect-auto">
+          <img id="modalImg" src="" alt="Product Preview" class="w-full h-full object-cover" />
+          <span id="modalBadge"
+            class="absolute top-3 left-3 px-3 py-1 rounded-lg bg-brand-charcoal/85 text-white text-xs font-semibold"></span>
+        </div>
+        <div class="p-6 sm:p-7 flex flex-col justify-between space-y-5">
+          <div>
+            <div class="flex items-start justify-between gap-2">
+              <span id="modalCode" class="text-xs font-bold uppercase tracking-wider text-pink-600"></span>
+              <button type="button" onclick="closeModal()"
+                class="w-8 h-8 rounded-full bg-stone-100 hover:bg-stone-200 text-stone-600 flex items-center justify-center transition"
+                aria-label="Close modal"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <h3 id="modalTitle" class="font-serif text-2xl font-bold mt-1"></h3>
+            <p id="modalDesc" class="text-xs sm:text-sm text-stone-600 mt-2 leading-relaxed"></p>
+            <div
+              class="mt-4 space-y-1.5 text-xs text-stone-600 bg-orange-50 p-3.5 rounded-2xl border border-orange-100">
+              <p><strong class="text-brand-woodDark">Timber:</strong> <span id="modalMaterial"></span></p>
+              <p><strong class="text-brand-woodDark">Pricing:</strong> Custom Quote on Inquiry (Zero Fixed Rates)</p>
+            </div>
+            <div class="mt-4">
+              <p class="text-xs font-bold uppercase tracking-wider text-stone-500 mb-2">Select Wood Polish: <span
+                  id="selectedFinishLabel" class="text-pink-600">Royal Honey Teak</span></p>
+              <div id="finishSwatches" class="flex flex-wrap gap-2"></div>
+            </div>
+          </div>
+          <div class="space-y-2.5 pt-2 border-t border-stone-100">
+            <a id="modalWhatsAppBtn" href="#" target="_blank" rel="noopener noreferrer"
+              class="w-full py-3 px-4 rounded-xl btn-wa text-sm font-bold flex items-center justify-center gap-2 shadow transition"><i
+                class="fa-brands fa-whatsapp text-lg"></i><span>Get Quote on WhatsApp (+91 6350379699)</span></a>
+            <button type="button" id="modalShortlistBtn"
+              class="w-full py-2.5 px-4 rounded-xl border border-stone-300 hover:bg-orange-50 text-brand-woodDark text-xs font-bold flex items-center justify-center gap-2 transition"></button>
+          </div>
         </div>
       </div>
     </div>
   </div>
-</div>
 
-<div id="shortlistDrawer" class="fixed inset-0 z-50 hidden">
-  <div onclick="toggleShortlistDrawer(false)" class="absolute inset-0 bg-black/60 backdrop-blur-sm"></div>
-  <aside class="absolute right-0 top-0 bottom-0 w-full max-w-md bg-white shadow-2xl flex flex-col justify-between">
-    <div class="p-5 border-b border-orange-100 flex items-center justify-between bg-orange-50">
-      <div><h3 class="font-serif text-xl font-bold grad-text">My Inquiry Shortlist</h3><p class="text-xs text-stone-500">Send all shortlisted designs together on WhatsApp</p></div>
-      <button type="button" onclick="toggleShortlistDrawer(false)" class="w-9 h-9 rounded-full bg-white border border-stone-200 text-stone-600 flex items-center justify-center" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
-    </div>
-    <div id="shortlistItemsContainer" class="flex-1 overflow-y-auto p-5 space-y-3"></div>
-    <div class="p-5 border-t border-orange-100 bg-orange-50 space-y-2.5">
-      <button type="button" id="sendShortlistWhatsAppBtn" onclick="sendShortlistToWhatsApp()" class="w-full py-3.5 px-4 rounded-xl btn-wa disabled:opacity-40 text-sm font-bold flex items-center justify-center gap-2 shadow transition"><i class="fa-brands fa-whatsapp text-lg"></i><span>Request Quote for Shortlist</span></button>
-      <button type="button" onclick="clearShortlist()" class="w-full py-2 text-xs font-semibold text-stone-500 hover:text-red-600 transition">Clear All Saved Items</button>
-    </div>
-  </aside>
-</div>
-
-<div id="lightboxModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/90 p-4">
-  <button type="button" onclick="closeLightbox()" class="absolute top-5 right-5 w-10 h-10 rounded-full bg-white/15 hover:bg-white/30 text-white flex items-center justify-center text-lg" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
-  <div class="max-w-4xl w-full text-center text-white space-y-3">
-    <img id="lightboxImg" src="" alt="Lookbook Room" class="max-h-[75vh] mx-auto rounded-2xl object-contain shadow-2xl" />
-    <h4 id="lightboxTitle" class="font-serif text-2xl font-bold"></h4>
-    <p id="lightboxCaption" class="text-xs sm:text-sm text-stone-300"></p>
+  <div id="shortlistDrawer" class="fixed inset-0 z-50 hidden">
+    <div onclick="toggleShortlistDrawer(false)" class="absolute inset-0 bg-black/60 backdrop-blur-sm"></div>
+    <aside class="absolute right-0 top-0 bottom-0 w-full max-w-md bg-white shadow-2xl flex flex-col justify-between">
+      <div class="p-5 border-b border-orange-100 flex items-center justify-between bg-orange-50">
+        <div>
+          <h3 class="font-serif text-xl font-bold grad-text">My Inquiry Shortlist</h3>
+          <p class="text-xs text-stone-500">Send all shortlisted designs together on WhatsApp</p>
+        </div>
+        <button type="button" onclick="toggleShortlistDrawer(false)"
+          class="w-9 h-9 rounded-full bg-white border border-stone-200 text-stone-600 flex items-center justify-center"
+          aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div id="shortlistItemsContainer" class="flex-1 overflow-y-auto p-5 space-y-3"></div>
+      <div class="p-5 border-t border-orange-100 bg-orange-50 space-y-2.5">
+        <button type="button" id="sendShortlistWhatsAppBtn" onclick="sendShortlistToWhatsApp()"
+          class="w-full py-3.5 px-4 rounded-xl btn-wa disabled:opacity-40 text-sm font-bold flex items-center justify-center gap-2 shadow transition"><i
+            class="fa-brands fa-whatsapp text-lg"></i><span>Request Quote for Shortlist</span></button>
+        <button type="button" onclick="clearShortlist()"
+          class="w-full py-2 text-xs font-semibold text-stone-500 hover:text-red-600 transition">Clear All Saved
+          Items</button>
+      </div>
+    </aside>
   </div>
-</div>
 
-<div id="toastBox" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 pointer-events-none"></div>
+  <div id="lightboxModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/90 p-4">
+    <button type="button" onclick="closeLightbox()"
+      class="absolute top-5 right-5 w-10 h-10 rounded-full bg-white/15 hover:bg-white/30 text-white flex items-center justify-center text-lg"
+      aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+    <div class="max-w-4xl w-full text-center text-white space-y-3">
+      <img id="lightboxImg" src="" alt="Lookbook Room"
+        class="max-h-[75vh] mx-auto rounded-2xl object-contain shadow-2xl" />
+      <h4 id="lightboxTitle" class="font-serif text-2xl font-bold"></h4>
+      <p id="lightboxCaption" class="text-xs sm:text-sm text-stone-300"></p>
+    </div>
+  </div>
 
-<script>
-const WA="916350379699";
-const U=id=>`https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=800&q=80`;
-const IMG={sofa1:U("1555041469-a586c61ea9bc"),sofa2:U("1493663284031-b7e3aefcae8e"),sofa3:U("1550254478-ead40cc54513"),livingRoom:U("1618221195710-dd6b41faaea6"),villaLiving:U("1600210492486-724fe5c67fb0"),coffee1:U("1533090481720-856c6e3c1fdc"),coffee2:U("1532372320572-cda225653a26"),tvUnit:U("1615873968403-89e068629265"),chair1:U("1567538096630-e0c55bd6374c"),chair2:U("1586023492125-27b2c045efd7"),diwan:U("1540574163026-643ea20ade25"),console:U("1595428774223-ef52624120d2"),shelf:U("1594620302200-9a762244a156"),bed1:U("1505693416388-ac5ce068fe85"),bed2:U("1522771739844-6a9f6d5f14af"),bed3:U("1540518614846-7eded433c457"),bed4:U("1616594039964-ae9021a400a0"),nightstand:U("1532372576444-dda954194ad0"),vanity:U("1616486338812-3dadae4b4ace"),bench:U("1519710164239-da123dc03ef4"),wardrobe1:U("1558997519-83ea9252edf8"),wardrobe2:U("1595526114035-0d45ed16cfbf"),dresser:U("1595515106969-1ce29566ff1c"),dining1:U("1617806118233-18e1de247200"),dining2:U("1615066390971-03e4e1c36ddf"),dining3:U("1615529182904-14819c35db37"),dining4:U("1577140917170-285929fb55b7"),roundTable:U("1530018607912-eff2daa1bac4"),stool:U("1503602642458-232111445657"),crockery:U("1556911220-bff31c812dba"),desk1:U("1518455027359-f3f8164ba6bd"),desk2:U("1593062096033-9a26b09da705"),desk3:U("1524758631624-e2822e304c36"),officeChair:U("1580480055273-228ff5388ef8"),studyChair:U("1592078615290-033ee584e267"),bookcase:U("1507842217343-583bb7270b66"),jhula:U("1600585154340-be6161a56a0c"),patio:U("1600210491892-03d54c0aaf87"),gardenBench:U("1598300042247-d088f8ab3a91"),mandir:U("1600585154526-990dced4db0d"),partition:U("1615874959474-d609969a20ed"),mirror:U("1618220179428-22790b461013"),pedestal:U("1581539250439-c96689b516dd")};
+  <div id="toastBox" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 pointer-events-none"></div>
 
-function applySvgFallback(el,title,cat){
-  el.onerror=null;
-  const svg=`<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#be185d"/><stop offset="100%" stop-color="#6d28d9"/></linearGradient></defs><rect width="800" height="600" fill="url(#g)"/><rect x="36" y="36" width="728" height="528" rx="24" fill="none" stroke="#fde68a" stroke-opacity="0.6" stroke-width="2"/><text x="400" y="255" fill="#fde68a" font-family="sans-serif" font-size="18" font-weight="700" letter-spacing="4" text-anchor="middle">${String(cat).toUpperCase()}</text><text x="400" y="305" fill="#fff" font-family="Georgia,serif" font-size="30" font-weight="700" text-anchor="middle">${String(title).slice(0,28).replace(/&/g,"&amp;").replace(/</g,"&lt;")}</text><text x="400" y="355" fill="#fbcfe8" font-family="sans-serif" font-size="16" text-anchor="middle">Khushwant Furniture Studio • +91 6350379699</text></svg>`;
-  el.src="data:image/svg+xml;charset=UTF-8,"+encodeURIComponent(svg);
-}
+  <script>
+    const WA = "916350379699";
+    const U = id => `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=800&q=80`;
+    const IMG = { sofa1: U("1555041469-a586c61ea9bc"), sofa2: U("1493663284031-b7e3aefcae8e"), sofa3: U("1550254478-ead40cc54513"), livingRoom: U("1618221195710-dd6b41faaea6"), villaLiving: U("1600210492486-724fe5c67fb0"), coffee1: U("1533090481720-856c6e3c1fdc"), coffee2: U("1532372320572-cda225653a26"), tvUnit: U("1615873968403-89e068629265"), chair1: U("1567538096630-e0c55bd6374c"), chair2: U("1586023492125-27b2c045efd7"), diwan: U("1540574163026-643ea20ade25"), console: U("1595428774223-ef52624120d2"), shelf: U("1594620302200-9a762244a156"), bed1: U("1505693416388-ac5ce068fe85"), bed2: U("1522771739844-6a9f6d5f14af"), bed3: U("1540518614846-7eded433c457"), bed4: U("1616594039964-ae9021a400a0"), nightstand: U("1532372576444-dda954194ad0"), vanity: U("1616486338812-3dadae4b4ace"), bench: U("1519710164239-da123dc03ef4"), wardrobe1: U("1558997519-83ea9252edf8"), wardrobe2: U("1595526114035-0d45ed16cfbf"), dresser: U("1595515106969-1ce29566ff1c"), dining1: U("1617806118233-18e1de247200"), dining2: U("1615066390971-03e4e1c36ddf"), dining3: U("1615529182904-14819c35db37"), dining4: U("1577140917170-285929fb55b7"), roundTable: U("1530018607912-eff2daa1bac4"), stool: U("1503602642458-232111445657"), crockery: U("1556911220-bff31c812dba"), desk1: U("1518455027359-f3f8164ba6bd"), desk2: U("1593062096033-9a26b09da705"), desk3: U("1524758631624-e2822e304c36"), officeChair: U("1580480055273-228ff5388ef8"), studyChair: U("1592078615290-033ee584e267"), bookcase: U("1507842217343-583bb7270b66"), jhula: U("1600585154340-be6161a56a0c"), patio: U("1600210491892-03d54c0aaf87"), gardenBench: U("1598300042247-d088f8ab3a91"), mandir: U("1600585154526-990dced4db0d"), partition: U("1615874959474-d609969a20ed"), mirror: U("1618220179428-22790b461013"), pedestal: U("1581539250439-c96689b516dd") };
 
-const woodFinishes=[{name:"Royal Honey Teak",hex:"#A8642A"},{name:"Rich Dark Walnut",hex:"#4A2C18"},{name:"Natural Sheesham",hex:"#8B5A2B"},{name:"Warm Golden Oak",hex:"#C68B45"},{name:"Matte Espresso",hex:"#2A2421"}];
-const heroSlides=[{title:"Royal Sheesham & Teak Living",image:IMG.livingRoom},{title:"Architectural Solid Wood Bedrooms",image:IMG.bed4},{title:"Handcrafted Heritage Dining Spaces",image:IMG.dining1},{title:"Bespoke Walk-In Wardrobes",image:IMG.wardrobe1}];
-const lookbookRooms=[
-{title:"Modern Villa Living Lounge",caption:"7-Seater Teak & Linen Sofa Installation • Ahmedabad",image:IMG.villaLiving},
-{title:"Master Suite Sanctuary",caption:"King Hydraulic Sheesham Bed & Panelling • Jaipur",image:IMG.bed4},
-{title:"Warm Family Dining Hall",caption:"8-Seater Solid Burma Teak Dining Set • Udaipur",image:IMG.dining3},
-{title:"Executive Director Study",caption:"Walnut Finish Desk & Library Unit • Surat",image:IMG.desk3},
-{title:"Bespoke Wardrobe Suite",caption:"Floor-to-Ceiling Sheesham Wardrobes • Vadodara",image:IMG.wardrobe2},
-{title:"Courtyard Verandah & Jhula",caption:"Carved Burma Teak Swing & Patio Set • Jodhpur",image:IMG.jhula}];
+    function applySvgFallback(el, title, cat) {
+      el.onerror = null;
+      const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#be185d"/><stop offset="100%" stop-color="#6d28d9"/></linearGradient></defs><rect width="800" height="600" fill="url(#g)"/><rect x="36" y="36" width="728" height="528" rx="24" fill="none" stroke="#fde68a" stroke-opacity="0.6" stroke-width="2"/><text x="400" y="255" fill="#fde68a" font-family="sans-serif" font-size="18" font-weight="700" letter-spacing="4" text-anchor="middle">${String(cat).toUpperCase()}</text><text x="400" y="305" fill="#fff" font-family="Georgia,serif" font-size="30" font-weight="700" text-anchor="middle">${String(title).slice(0, 28).replace(/&/g, "&amp;").replace(/</g, "&lt;")}</text><text x="400" y="355" fill="#fbcfe8" font-family="sans-serif" font-size="16" text-anchor="middle">Khushwant Furniture Studio • +91 6350379699</text></svg>`;
+      el.src = "data:image/svg+xml;charset=UTF-8," + encodeURIComponent(svg);
+    }
 
-const CATS=[["Living Room",10],["Bedroom",8],["Dining & Kitchen",8],["Wardrobes & Storage",8],["Study & Office",7],["Mandir & Decor",7],["Outdoor & Jhula",6]];
-const NAV=[["All","All 54 Designs"],["Living Room","Living"],["Bedroom","Bedroom"],["Dining & Kitchen","Dining"],["Wardrobes & Storage","Wardrobes"],["Study & Office","Office"],["Mandir & Decor","Mandir"],["Outdoor & Jhula","Jhula"]];
+    const woodFinishes = [{ name: "Royal Honey Teak", hex: "#A8642A" }, { name: "Rich Dark Walnut", hex: "#4A2C18" }, { name: "Natural Sheesham", hex: "#8B5A2B" }, { name: "Warm Golden Oak", hex: "#C68B45" }, { name: "Matte Espresso", hex: "#2A2421" }];
+    const heroSlides = [{ title: "Royal Sheesham & Teak Living", image: IMG.livingRoom }, { title: "Architectural Solid Wood Bedrooms", image: IMG.bed4 }, { title: "Handcrafted Heritage Dining Spaces", image: IMG.dining1 }, { title: "Bespoke Walk-In Wardrobes", image: IMG.wardrobe1 }];
+    const lookbookRooms = [
+      { title: "Modern Villa Living Lounge", caption: "7-Seater Teak & Linen Sofa Installation • Ahmedabad", image: IMG.villaLiving },
+      { title: "Master Suite Sanctuary", caption: "King Hydraulic Sheesham Bed & Panelling • Jaipur", image: IMG.bed4 },
+      { title: "Warm Family Dining Hall", caption: "8-Seater Solid Burma Teak Dining Set • Udaipur", image: IMG.dining3 },
+      { title: "Executive Director Study", caption: "Walnut Finish Desk & Library Unit • Surat", image: IMG.desk3 },
+      { title: "Bespoke Wardrobe Suite", caption: "Floor-to-Ceiling Sheesham Wardrobes • Vadodara", image: IMG.wardrobe2 },
+      { title: "Courtyard Verandah & Jhula", caption: "Carved Burma Teak Swing & Patio Set • Jodhpur", image: IMG.jhula }];
 
-// [id, name, category, material, dimensions, imageKey, description]
-const rawItems=[
-["KF-01","Maharaja Royal 5-Seater Sheesham Sofa","Living Room","Solid Sheesham Wood","82 × 32 × 34 in","sofa1","Hand-carved solid Sheesham frame with high-density cushions and breathable handloom upholstery."],
-["KF-02","Jaipur Heritage Carved Coffee Table","Living Room","Seasoned Burma Teak","44 × 24 × 17 in","coffee1","Rectangular solid teak center table featuring lower magazine slat shelf and satin polish."],
-["KF-03","Aurelia L-Shape Velvet Corner Lounger","Living Room","Seasoned Teak + Velvet","96 × 64 × 32 in","sofa2","Spacious sectional corner sofa for luxury living rooms with stain-resistant fabric."],
-["KF-04","Noor Fluted Solid Wood TV Media Unit","Living Room","Solid Sheesham Wood","72 × 18 × 22 in","tvUnit","Supports up to 85-inch TVs with concealed cable routing and soft-close fluted shutters."],
-["KF-05","Aravalli Woven Rattan & Teak Armchair","Living Room","Burma Teak & Rattan","27 × 29 × 31 in","chair1","Artisanal handwoven cane backrest with sculpted solid teak armrests."],
-["KF-06","Udaipur Carved Wooden Diwan Daybed","Living Room","Solid Sheesham Wood","75 × 33 × 30 in","diwan","Traditional Indian diwan with turned spindle railings and heavy hardwood base."],
-["KF-07","Veda Nesting Trio Side & Coffee Tables","Living Room","Acacia Hardwood","22 × 16 × 20 in","coffee2","Space-saving stackable hardwood nesting tables ideal for entertaining guests."],
-["KF-08","Jodhpur Brass-Inlay Foyer Console","Living Room","Sheesham & Brass Inlay","48 × 16 × 32 in","console","Hand-hammered geometric brass inlay on drawer fronts for grand entryways."],
-["KF-09","Saffron Tufted Wingback Lounge Chair","Living Room","Teak Frame + Suede","31 × 33 × 41 in","chair2","Deep button-tufted high backrest with pocket-spring seating and tapered teak legs."],
-["KF-10","Sabarmati Minimalist 3-Seater Teak Sofa","Living Room","Solid Burma Teak","76 × 31 × 32 in","sofa3","Mid-century clean-lined solid teak sofa with removable Belgian linen cushions."],
-["KF-11","Rajwada King Hydraulic Storage Bed","Bedroom","Solid Sheesham Wood","84 × 75 × 44 in","bed1","Heavy-duty hydraulic box storage with kiln-dried Sheesham planks and tufted headboard."],
-["KF-12","Mewar Queen Bed with Woven Cane Back","Bedroom","Burma Teak & Rattan","82 × 63 × 44 in","bed2","Breathable natural rattan cane headboard framed in seasoned Burma teak."],
-["KF-13","Pratap Low-Profile Architectural Bed","Bedroom","Acacia & Teak Wood","82 × 64 × 36 in","bed3","Contemporary low-height platform bed with floating side ledges and silent joinery."],
-["KF-14","Chittorgarh Four-Poster Canopy Bed","Bedroom","Solid Burma Teak","84 × 74 × 82 in","bed4","Statement four-poster solid teak canopy bed crafted for master suites."],
-["KF-15","Amber Pair of Fluted Bedside Tables","Bedroom","Solid Sheesham Wood","18 × 16 × 22 in","nightstand","Matched pair of nightstands with soft-close drawers and open shelf."],
-["KF-16","Padmini Full-Length Vanity Dresser & Stool","Bedroom","Solid Sheesham Wood","34 × 17 × 70 in","vanity","Tall dressing unit with organizer shelves and cushioned wooden pouffe."],
-["KF-17","Kumbhalgarh Upholstered End-of-Bed Bench","Bedroom","Sheesham & Bouclé","50 × 18 × 19 in","bench","Plush bench with turned hardwood legs for the foot of king or queen beds."],
-["KF-18","Nandini Carved Headboard Super-King Bed","Bedroom","Seasoned Burma Teak","86 × 78 × 48 in","bed1","Hand-chiseled floral relief headboard in golden Burma teak with deep under-bed drawers."],
-["KF-19","Darbar 6-Seater Sheesham Dining Set","Dining & Kitchen","Solid Sheesham Wood","70 × 36 × 30 in","dining1","Complete 6-seater live-grain dining table with 6 contoured cushioned chairs."],
-["KF-20","Narmada 4-Seater Compact Dining Set","Dining & Kitchen","Seasoned Burma Teak","48 × 32 × 30 in","dining2","Refined 4-seater table with chamfered edges and slatted teak chairs."],
-["KF-21","Mandvi 8-Seater Grand Banquet Dining Table","Dining & Kitchen","Thick Slab Burma Teak","90 × 40 × 30 in","dining3","Statement 8-seater table built from 2-inch thick seasoned teak planks."],
-["KF-22","Malwa 6-Seater Dining Table with Bench","Dining & Kitchen","Solid Sheesham Wood","68 × 36 × 30 in","dining4","Family dining set pairing 4 upholstered chairs with a 3-seater wooden bench."],
-["KF-23","Chambal Circular Pedestal 4-Seater Table","Dining & Kitchen","Solid Burma Teak","46 × 46 × 30 in","roundTable","Round central-pedestal dining table crafted for intimate family meals."],
-["KF-24","Bikaner Glass-Door Crockery Cabinet","Dining & Kitchen","Sheesham & Toughened Glass","40 × 17 × 74 in","crockery","Illuminated glass display for fine tableware with enclosed lower storage."],
-["KF-25","Deccan Saddle-Seat Kitchen Bar Stools","Dining & Kitchen","Acacia & Brass Footrest","17 × 16 × 28 in","stool","Scooped wooden counter stools with solid brass footrest reinforcement."],
-["KF-26","Sorath Cane-Front Buffet Credenza","Dining & Kitchen","Teak Wood & Rattan","58 × 18 × 33 in","tvUnit","Rattan-paneled sideboard with cutlery drawers and platter storage."],
-["KF-27","Grand 3-Door Solid Sheesham Wardrobe","Wardrobes & Storage","Seasoned Sheesham Wood","66 × 22 × 80 in","wardrobe1","Full-height almirah with lockable safe, hanging bays, and linen shelves."],
-["KF-28","Girnar 4-Door Master Walk-In Wardrobe","Wardrobes & Storage","Solid Sheesham Wood","78 × 23 × 84 in","wardrobe2","Expansive four-door wardrobe with integrated overhead loft storage."],
-["KF-29","Surya 6-Drawer Wide Linen Dresser","Wardrobes & Storage","Solid Burma Teak","48 × 18 × 34 in","dresser","Six deep dovetail-joint drawers for effortless bedroom organization."],
-["KF-30","Lothal Sliding-Door Mirror & Teak Almirah","Wardrobes & Storage","Burma Teak & Mirror","72 × 22 × 82 in","wardrobe1","Soft-close sliding track wardrobe with full-length dressing mirror panel."],
-["KF-31","Kutch Woven Cane 2-Door Accent Armoire","Wardrobes & Storage","Teak & Natural Rattan","42 × 20 × 74 in","wardrobe2","Breathable rattan-paneled armoire ideal for sarees, woolens, and guest rooms."],
-["KF-32","Ranthambore Solid Wood Shoe & Foyer Unit","Wardrobes & Storage","Acacia & Sheesham Wood","40 × 16 × 38 in","console","Ventilated louvered shoe rack with utility key drawers for entrances."],
-["KF-33","Patan Heritage Brass-Strapped Storage Trunk","Wardrobes & Storage","Sheesham & Brass Fittings","42 × 19 × 20 in","diwan","Hand-forged brass corner straps and hydraulic stay lid for quilts and keepsakes."],
-["KF-34","Vastralaya 5-Drawer Tallboy Chest","Wardrobes & Storage","Solid Burma Teak","26 × 18 × 50 in","nightstand","Space-efficient vertical chest with velvet-lined top organizer tray."],
-["KF-35","Chanakya Executive Director Desk","Study & Office","Solid Sheesham Wood","60 × 28 × 30 in","desk1","Commanding executive desk with three lockable drawers and wire management."],
-["KF-36","Takshashila Minimalist Home Study Desk","Study & Office","Sheesham Hardwood","44 × 22 × 30 in","desk2","Sleek work-from-home desk with slim drawers and solid wood trestle legs."],
-["KF-37","Saraswati L-Shaped Architect Workstation","Study & Office","Sheesham Top & Steel","64 × 50 × 30 in","desk3","Expansive corner studio desk with dual-screen and drafting space."],
-["KF-38","Vriksha Ergonomic High-Back Office Chair","Study & Office","Teak Armrests & Mesh","25 × 25 × 46 in","officeChair","Lumbar-contoured ergonomic chair for long work sessions."],
-["KF-39","Nalanda Glass-Door Library Bookcase","Study & Office","Solid Burma Teak","38 × 15 × 76 in","bookcase","Dust-protected glass shutter library cabinet for chambers and home studies."],
-["KF-40","Ashoka Solid Wood Study Armchair","Study & Office","Sheesham & Leatherette","23 × 23 × 34 in","studyChair","Timeless wooden study chair with curved ergonomic spine support."],
-["KF-41","Kashi 5-Tier Open Office Display Rack","Study & Office","Solid Sheesham Wood","36 × 14 × 72 in","shelf","Five-tier open shelving with lower cabinet storage for files and books."],
-["KF-42","Somnath Carved Shikhar Wooden Mandir","Mandir & Decor","Solid Burma Teak","32 × 18 × 60 in","mandir","Temple-dome wooden mandir with carved pillars, diya tray, and drawers."],
-["KF-43","Dwarka Wall-Mounted Teak Pooja Temple","Mandir & Decor","Seasoned Teak Wood","24 × 13 × 34 in","mandir","Compact wall-hung home mandir with jaali lattice panels and incense drawer."],
-["KF-44","Hawa Mahal 4-Panel Carved Room Partition","Mandir & Decor","Solid Sheesham Wood","80 × 1.5 × 72 in","partition","Foldable architectural jaali divider screen for living or pooja spaces."],
-["KF-45","Marwar Full-Length Carved Floor Mirror","Mandir & Decor","Solid Sheesham Wood","30 × 2 × 72 in","mirror","Oversized arched solid wood mirror that amplifies natural room light."],
-["KF-46","Pushkar Sculpted Pedestal Lamp Stand","Mandir & Decor","Turned Burma Teak","14 × 14 × 32 in","pedestal","Hand-turned teak corner pedestal for brass lamps and indoor planters."],
-["KF-47","Shrinathji Backlit Jaali Temple Cabinet","Mandir & Decor","Burma Teak & LED Panel","36 × 18 × 66 in","shelf","Enclosed pooja cabinet with lotus-cut jaali doors and warm backlighting."],
-["KF-48","Ujjain Carved Brass-Bell Pooja Chowki","Mandir & Decor","Solid Burma Teak","24 × 18 × 10 in","coffee2","Low ceremonial wooden chowki with hand-carved lotus apron."],
-["KF-49","Bikaner Traditional Carved Wooden Jhula","Outdoor & Jhula","Carved Teak & Brass Chains","66 × 28 × 78 in","jhula","Heirloom-grade carved wooden swing on heavy solid brass chains."],
-["KF-50","Saputara Weather-Sealed Teak Patio Set","Outdoor & Jhula","Marine-Sealed Burma Teak","62 × 30 × 31 in","patio","All-weather oiled teak 4-piece terrace and garden sofa lounge set."],
-["KF-51","Mount Abu Slatted Teak Garden Bench","Outdoor & Jhula","Seasoned Burma Teak","54 × 23 × 35 in","gardenBench","Curved slatted teak bench built for open courtyards and lawns."],
-["KF-52","Gokarna Folding Teak Balcony Bistro Set","Outdoor & Jhula","Solid Burma Teak","28 × 28 × 29 in","chair1","Compact foldable morning-coffee bistro set in moisture-resistant teak."],
-["KF-53","Varanasi Ceiling-Hung Teak Plank Jhula","Outdoor & Jhula","Solid Teak & Brass Links","54 × 24 × 22 in","livingRoom","Thick-plank swing seat with carved bolsters and heavy brass ceiling hooks."],
-["KF-54","Kovalam Reclining Terrace Sun Lounger","Outdoor & Jhula","Oil-Rubbed Burma Teak","76 × 26 × 15 in","chair2","Five-position adjustable backrest sun lounger with slide-out tray."]
-];
-const furnitureCatalog=rawItems.map(([id,name,category,material,dimensions,img,description])=>({id,name,category,material,dimensions,image:IMG[img],description}));
+    const CATS = [["Living Room", 10], ["Bedroom", 8], ["Dining & Kitchen", 8], ["Wardrobes & Storage", 8], ["Study & Office", 7], ["Mandir & Decor", 7], ["Outdoor & Jhula", 6]];
+    const NAV = [["All", "All 54 Designs"], ["Living Room", "Living"], ["Bedroom", "Bedroom"], ["Dining & Kitchen", "Dining"], ["Wardrobes & Storage", "Wardrobes"], ["Study & Office", "Office"], ["Mandir & Decor", "Mandir"], ["Outdoor & Jhula", "Jhula"]];
 
-let activeCategory="All",heroIndex=0,currentModalItem=null,selectedFinish=woodFinishes[0].name,shortlist=[];
-try{shortlist=JSON.parse(localStorage.getItem("khushwant_shortlist")||"[]")}catch(e){shortlist=[]}
-const $=id=>document.getElementById(id);
-const esc=s=>String(s).replace(/'/g,"").replace(/"/g,"");
+    // [id, name, category, material, dimensions, imageKey, description]
+    const rawItems = [
+      ["KF-01", "Maharaja Royal 5-Seater Sheesham Sofa", "Living Room", "Solid Sheesham Wood", "82 × 32 × 34 in", "sofa1", "Hand-carved solid Sheesham frame with high-density cushions and breathable handloom upholstery."],
+      ["KF-02", "Jaipur Heritage Carved Coffee Table", "Living Room", "Seasoned Burma Teak", "44 × 24 × 17 in", "coffee1", "Rectangular solid teak center table featuring lower magazine slat shelf and satin polish."],
+      ["KF-03", "Aurelia L-Shape Velvet Corner Lounger", "Living Room", "Seasoned Teak + Velvet", "96 × 64 × 32 in", "sofa2", "Spacious sectional corner sofa for luxury living rooms with stain-resistant fabric."],
+      ["KF-04", "Noor Fluted Solid Wood TV Media Unit", "Living Room", "Solid Sheesham Wood", "72 × 18 × 22 in", "tvUnit", "Supports up to 85-inch TVs with concealed cable routing and soft-close fluted shutters."],
+      ["KF-05", "Aravalli Woven Rattan & Teak Armchair", "Living Room", "Burma Teak & Rattan", "27 × 29 × 31 in", "chair1", "Artisanal handwoven cane backrest with sculpted solid teak armrests."],
+      ["KF-06", "Udaipur Carved Wooden Diwan Daybed", "Living Room", "Solid Sheesham Wood", "75 × 33 × 30 in", "diwan", "Traditional Indian diwan with turned spindle railings and heavy hardwood base."],
+      ["KF-08", "Jodhpur Brass-Inlay Foyer Console", "Living Room", "Sheesham & Brass Inlay", "48 × 16 × 32 in", "console", "Hand-hammered geometric brass inlay on drawer fronts for grand entryways."],
+      ["KF-09", "Saffron Tufted Wingback Lounge Chair", "Living Room", "Teak Frame + Suede", "31 × 33 × 41 in", "chair2", "Deep button-tufted high backrest with pocket-spring seating and tapered teak legs."],
+      ["KF-10", "Sabarmati Minimalist 3-Seater Teak Sofa", "Living Room", "Solid Burma Teak", "76 × 31 × 32 in", "sofa3", "Mid-century clean-lined solid teak sofa with removable Belgian linen cushions."],
+      ["KF-11", "Rajwada King Hydraulic Storage Bed", "Bedroom", "Solid Sheesham Wood", "84 × 75 × 44 in", "bed1", "Heavy-duty hydraulic box storage with kiln-dried Sheesham planks and tufted headboard."],
+      ["KF-12", "Mewar Queen Bed with Woven Cane Back", "Bedroom", "Burma Teak & Rattan", "82 × 63 × 44 in", "bed2", "Breathable natural rattan cane headboard framed in seasoned Burma teak."],
+      ["KF-13", "Pratap Low-Profile Architectural Bed", "Bedroom", "Acacia & Teak Wood", "82 × 64 × 36 in", "bed3", "Contemporary low-height platform bed with floating side ledges and silent joinery."],
+      ["KF-14", "Chittorgarh Four-Poster Canopy Bed", "Bedroom", "Solid Burma Teak", "84 × 74 × 82 in", "bed4", "Statement four-poster solid teak canopy bed crafted for master suites."],
+      ["KF-15", "Amber Pair of Fluted Bedside Tables", "Bedroom", "Solid Sheesham Wood", "18 × 16 × 22 in", "nightstand", "Matched pair of nightstands with soft-close drawers and open shelf."],
+      ["KF-16", "Padmini Full-Length Vanity Dresser & Stool", "Bedroom", "Solid Sheesham Wood", "34 × 17 × 70 in", "vanity", "Tall dressing unit with organizer shelves and cushioned wooden pouffe."],
+      ["KF-17", "Kumbhalgarh Upholstered End-of-Bed Bench", "Bedroom", "Sheesham & Bouclé", "50 × 18 × 19 in", "bench", "Plush bench with turned hardwood legs for the foot of king or queen beds."],
+      ["KF-18", "Nandini Carved Headboard Super-King Bed", "Bedroom", "Seasoned Burma Teak", "86 × 78 × 48 in", "bed1", "Hand-chiseled floral relief headboard in golden Burma teak with deep under-bed drawers."],
+      ["KF-19", "Darbar 6-Seater Sheesham Dining Set", "Dining & Kitchen", "Solid Sheesham Wood", "70 × 36 × 30 in", "dining1", "Complete 6-seater live-grain dining table with 6 contoured cushioned chairs."],
+      ["KF-20", "Narmada 4-Seater Compact Dining Set", "Dining & Kitchen", "Seasoned Burma Teak", "48 × 32 × 30 in", "dining2", "Refined 4-seater table with chamfered edges and slatted teak chairs."],
+      ["KF-21", "Mandvi 8-Seater Grand Banquet Dining Table", "Dining & Kitchen", "Thick Slab Burma Teak", "90 × 40 × 30 in", "dining3", "Statement 8-seater table built from 2-inch thick seasoned teak planks."],
+      ["KF-22", "Malwa 6-Seater Dining Table with Bench", "Dining & Kitchen", "Solid Sheesham Wood", "68 × 36 × 30 in", "dining4", "Family dining set pairing 4 upholstered chairs with a 3-seater wooden bench."],
+      ["KF-23", "Chambal Circular Pedestal 4-Seater Table", "Dining & Kitchen", "Solid Burma Teak", "46 × 46 × 30 in", "roundTable", "Round central-pedestal dining table crafted for intimate family meals."],
+      ["KF-24", "Bikaner Glass-Door Crockery Cabinet", "Dining & Kitchen", "Sheesham & Toughened Glass", "40 × 17 × 74 in", "crockery", "Illuminated glass display for fine tableware with enclosed lower storage."],
+      ["KF-25", "Deccan Saddle-Seat Kitchen Bar Stools", "Dining & Kitchen", "Acacia & Brass Footrest", "17 × 16 × 28 in", "stool", "Scooped wooden counter stools with solid brass footrest reinforcement."],
+      ["KF-26", "Sorath Cane-Front Buffet Credenza", "Dining & Kitchen", "Teak Wood & Rattan", "58 × 18 × 33 in", "tvUnit", "Rattan-paneled sideboard with cutlery drawers and platter storage."],
+      ["KF-27", "Grand 3-Door Solid Sheesham Wardrobe", "Wardrobes & Storage", "Seasoned Sheesham Wood", "66 × 22 × 80 in", "wardrobe1", "Full-height almirah with lockable safe, hanging bays, and linen shelves."],
+      ["KF-28", "Girnar 4-Door Master Walk-In Wardrobe", "Wardrobes & Storage", "Solid Sheesham Wood", "78 × 23 × 84 in", "wardrobe2", "Expansive four-door wardrobe with integrated overhead loft storage."],
+      ["KF-29", "Surya 6-Drawer Wide Linen Dresser", "Wardrobes & Storage", "Solid Burma Teak", "48 × 18 × 34 in", "dresser", "Six deep dovetail-joint drawers for effortless bedroom organization."],
+      ["KF-30", "Lothal Sliding-Door Mirror & Teak Almirah", "Wardrobes & Storage", "Burma Teak & Mirror", "72 × 22 × 82 in", "wardrobe1", "Soft-close sliding track wardrobe with full-length dressing mirror panel."],
+      ["KF-31", "Kutch Woven Cane 2-Door Accent Armoire", "Wardrobes & Storage", "Teak & Natural Rattan", "42 × 20 × 74 in", "wardrobe2", "Breathable rattan-paneled armoire ideal for sarees, woolens, and guest rooms."],
+      ["KF-32", "Ranthambore Solid Wood Shoe & Foyer Unit", "Wardrobes & Storage", "Acacia & Sheesham Wood", "40 × 16 × 38 in", "console", "Ventilated louvered shoe rack with utility key drawers for entrances."],
+      ["KF-33", "Patan Heritage Brass-Strapped Storage Trunk", "Wardrobes & Storage", "Sheesham & Brass Fittings", "42 × 19 × 20 in", "diwan", "Hand-forged brass corner straps and hydraulic stay lid for quilts and keepsakes."],
+      ["KF-34", "Vastralaya 5-Drawer Tallboy Chest", "Wardrobes & Storage", "Solid Burma Teak", "26 × 18 × 50 in", "nightstand", "Space-efficient vertical chest with velvet-lined top organizer tray."],
+      ["KF-35", "Chanakya Executive Director Desk", "Study & Office", "Solid Sheesham Wood", "60 × 28 × 30 in", "desk1", "Commanding executive desk with three lockable drawers and wire management."],
+      ["KF-36", "Takshashila Minimalist Home Study Desk", "Study & Office", "Sheesham Hardwood", "44 × 22 × 30 in", "desk2", "Sleek work-from-home desk with slim drawers and solid wood trestle legs."],
+      ["KF-37", "Saraswati L-Shaped Architect Workstation", "Study & Office", "Sheesham Top & Steel", "64 × 50 × 30 in", "desk3", "Expansive corner studio desk with dual-screen and drafting space."],
+      ["KF-38", "Vriksha Ergonomic High-Back Office Chair", "Study & Office", "Teak Armrests & Mesh", "25 × 25 × 46 in", "officeChair", "Lumbar-contoured ergonomic chair for long work sessions."],
+      ["KF-39", "Nalanda Glass-Door Library Bookcase", "Study & Office", "Solid Burma Teak", "38 × 15 × 76 in", "bookcase", "Dust-protected glass shutter library cabinet for chambers and home studies."],
+      ["KF-40", "Ashoka Solid Wood Study Armchair", "Study & Office", "Sheesham & Leatherette", "23 × 23 × 34 in", "studyChair", "Timeless wooden study chair with curved ergonomic spine support."],
+      ["KF-41", "Kashi 5-Tier Open Office Display Rack", "Study & Office", "Solid Sheesham Wood", "36 × 14 × 72 in", "shelf", "Five-tier open shelving with lower cabinet storage for files and books."],
+      ["KF-42", "Somnath Carved Shikhar Wooden Mandir", "Mandir & Decor", "Solid Burma Teak", "32 × 18 × 60 in", "mandir", "Temple-dome wooden mandir with carved pillars, diya tray, and drawers."],
+      ["KF-43", "Dwarka Wall-Mounted Teak Pooja Temple", "Mandir & Decor", "Seasoned Teak Wood", "24 × 13 × 34 in", "mandir", "Compact wall-hung home mandir with jaali lattice panels and incense drawer."],
+      ["KF-44", "Hawa Mahal 4-Panel Carved Room Partition", "Mandir & Decor", "Solid Sheesham Wood", "80 × 1.5 × 72 in", "partition", "Foldable architectural jaali divider screen for living or pooja spaces."],
+      ["KF-45", "Marwar Full-Length Carved Floor Mirror", "Mandir & Decor", "Solid Sheesham Wood", "30 × 2 × 72 in", "mirror", "Oversized arched solid wood mirror that amplifies natural room light."],
+      ["KF-46", "Pushkar Sculpted Pedestal Lamp Stand", "Mandir & Decor", "Turned Burma Teak", "14 × 14 × 32 in", "pedestal", "Hand-turned teak corner pedestal for brass lamps and indoor planters."],
+      ["KF-47", "Shrinathji Backlit Jaali Temple Cabinet", "Mandir & Decor", "Burma Teak & LED Panel", "36 × 18 × 66 in", "shelf", "Enclosed pooja cabinet with lotus-cut jaali doors and warm backlighting."],
+      ["KF-49", "Bikaner Traditional Carved Wooden Jhula", "Outdoor & Jhula", "Carved Teak & Brass Chains", "66 × 28 × 78 in", "jhula", "Heirloom-grade carved wooden swing on heavy solid brass chains."],
+      ["KF-50", "Saputara Weather-Sealed Teak Patio Set", "Outdoor & Jhula", "Marine-Sealed Burma Teak", "62 × 30 × 31 in", "patio", "All-weather oiled teak 4-piece terrace and garden sofa lounge set."],
+      ["KF-51", "Mount Abu Slatted Teak Garden Bench", "Outdoor & Jhula", "Seasoned Burma Teak", "54 × 23 × 35 in", "gardenBench", "Curved slatted teak bench built for open courtyards and lawns."],
+      ["KF-52", "Gokarna Folding Teak Balcony Bistro Set", "Outdoor & Jhula", "Solid Burma Teak", "28 × 28 × 29 in", "chair1", "Compact foldable morning-coffee bistro set in moisture-resistant teak."],
+      ["KF-53", "Varanasi Ceiling-Hung Teak Plank Jhula", "Outdoor & Jhula", "Solid Teak & Brass Links", "54 × 24 × 22 in", "livingRoom", "Thick-plank swing seat with carved bolsters and heavy brass ceiling hooks."],
+      ["KF-54", "Kovalam Reclining Terrace Sun Lounger", "Outdoor & Jhula", "Oil-Rubbed Burma Teak", "76 × 26 × 15 in", "chair2", "Five-position adjustable backrest sun lounger with slide-out tray."]
+    ];
+    const furnitureCatalog = rawItems.map(([id, name, category, material, dimensions, img, description]) => ({ id, name, category, material, dimensions, image: IMG[img], description }));
 
-function getWhatsAppUrl(item,finish="Royal Honey Teak"){
-  const msg=`Namaste Khushwant Furniture!\nI would like a *Custom Quote* for:\n• Design: *${item.name}* (${item.id})\n• Category: ${item.category}\n• Timber: ${item.material}\n• Polish: ${finish}`;
-  return `https://wa.me/${WA}?text=${encodeURIComponent(msg)}`;
-}
-function showToast(t){
-  $("toastBox").innerHTML=`<div class="bg-brand-charcoal text-white text-xs sm:text-sm font-medium px-4 py-3 rounded-xl shadow-2xl flex items-center gap-2"><i class="fa-solid fa-circle-check text-yellow-300"></i><span>${t}</span></div>`;
-  clearTimeout(window._tt);window._tt=setTimeout(()=>{$("toastBox").innerHTML=""},2400);
-}
-function cycleHero(d){
-  heroIndex=(heroIndex+d+heroSlides.length)%heroSlides.length;
-  $("heroImg").src=heroSlides[heroIndex].image;
-  $("heroTitle").textContent=heroSlides[heroIndex].title;
-}
-function saveShortlist(){try{localStorage.setItem("khushwant_shortlist",JSON.stringify(shortlist))}catch(e){}renderShortlistUI()}
-function toggleShortlistItem(id){
-  const i=shortlist.indexOf(id),item=furnitureCatalog.find(x=>x.id===id);
-  if(!item)return;
-  if(i===-1){shortlist.push(id);showToast(`Added ${item.id} to Shortlist`)}else{shortlist.splice(i,1);showToast(`Removed ${item.id} from Shortlist`)}
-  saveShortlist();filterCatalog();
-  if(currentModalItem&&currentModalItem.id===id)updateModalShortlistBtn(id);
-}
-function clearShortlist(){shortlist=[];saveShortlist();filterCatalog();showToast("Shortlist cleared")}
-function toggleShortlistDrawer(open){$("shortlistDrawer").classList.toggle("hidden",!open);document.body.style.overflow=open?"hidden":""}
-function renderShortlistUI(){
-  $("shortlistBadge").textContent=shortlist.length;
-  const c=$("shortlistItemsContainer"),b=$("sendShortlistWhatsAppBtn");
-  if(!shortlist.length){
-    b.disabled=true;
-    c.innerHTML=`<div class="text-center py-14 text-stone-400"><i class="fa-regular fa-bookmark text-4xl mb-3 text-pink-300"></i><p class="font-serif text-lg font-bold text-stone-700">Your Shortlist is Empty</p><p class="text-xs text-stone-500 mt-1">Bookmark designs to request a combined quote on WhatsApp.</p></div>`;
-    return;
-  }
-  b.disabled=false;
-  c.innerHTML=shortlist.map(id=>{
-    const it=furnitureCatalog.find(x=>x.id===id);if(!it)return"";
-    return `<div class="flex items-center gap-3 p-3 rounded-2xl bg-orange-50 border border-orange-100">
+    let activeCategory = "All", heroIndex = 0, currentModalItem = null, selectedFinish = woodFinishes[0].name, shortlist = [];
+    try { shortlist = JSON.parse(localStorage.getItem("khushwant_shortlist") || "[]") } catch (e) { shortlist = [] }
+    const $ = id => document.getElementById(id);
+    const esc = s => String(s).replace(/'/g, "").replace(/"/g, "");
+
+    function getWhatsAppUrl(item, finish = "Royal Honey Teak") {
+      const msg = `Namaste Khushwant Furniture!\nI would like a *Custom Quote* for:\n• Design: *${item.name}* (${item.id})\n• Category: ${item.category}\n• Timber: ${item.material}\n• Polish: ${finish}`;
+      return `https://wa.me/${WA}?text=${encodeURIComponent(msg)}`;
+    }
+    function showToast(t) {
+      $("toastBox").innerHTML = `<div class="bg-brand-charcoal text-white text-xs sm:text-sm font-medium px-4 py-3 rounded-xl shadow-2xl flex items-center gap-2"><i class="fa-solid fa-circle-check text-yellow-300"></i><span>${t}</span></div>`;
+      clearTimeout(window._tt); window._tt = setTimeout(() => { $("toastBox").innerHTML = "" }, 2400);
+    }
+    function cycleHero(d) {
+      heroIndex = (heroIndex + d + heroSlides.length) % heroSlides.length;
+      $("heroImg").src = heroSlides[heroIndex].image;
+      $("heroTitle").textContent = heroSlides[heroIndex].title;
+    }
+    function saveShortlist() { try { localStorage.setItem("khushwant_shortlist", JSON.stringify(shortlist)) } catch (e) { } renderShortlistUI() }
+    function toggleShortlistItem(id) {
+      const i = shortlist.indexOf(id), item = furnitureCatalog.find(x => x.id === id);
+      if (!item) return;
+      if (i === -1) { shortlist.push(id); showToast(`Added ${item.id} to Shortlist`) } else { shortlist.splice(i, 1); showToast(`Removed ${item.id} from Shortlist`) }
+      saveShortlist(); filterCatalog();
+      if (currentModalItem && currentModalItem.id === id) updateModalShortlistBtn(id);
+    }
+    function clearShortlist() { shortlist = []; saveShortlist(); filterCatalog(); showToast("Shortlist cleared") }
+    function toggleShortlistDrawer(open) { $("shortlistDrawer").classList.toggle("hidden", !open); document.body.style.overflow = open ? "hidden" : "" }
+    function renderShortlistUI() {
+      $("shortlistBadge").textContent = shortlist.length;
+      const c = $("shortlistItemsContainer"), b = $("sendShortlistWhatsAppBtn");
+      if (!shortlist.length) {
+        b.disabled = true;
+        c.innerHTML = `<div class="text-center py-14 text-stone-400"><i class="fa-regular fa-bookmark text-4xl mb-3 text-pink-300"></i><p class="font-serif text-lg font-bold text-stone-700">Your Shortlist is Empty</p><p class="text-xs text-stone-500 mt-1">Bookmark designs to request a combined quote on WhatsApp.</p></div>`;
+        return;
+      }
+      b.disabled = false;
+      c.innerHTML = shortlist.map(id => {
+        const it = furnitureCatalog.find(x => x.id === id); if (!it) return "";
+        return `<div class="flex items-center gap-3 p-3 rounded-2xl bg-orange-50 border border-orange-100">
       <img src="${it.image}" alt="${esc(it.name)}" onerror="applySvgFallback(this,'${esc(it.name)}','${it.category}')" class="w-16 h-16 rounded-xl object-cover shrink-0 bg-stone-200" />
       <div class="flex-1 min-w-0"><span class="text-[10px] font-bold uppercase tracking-wider text-pink-600">${it.id} • ${it.category}</span>
       <h4 class="font-serif text-sm font-bold truncate">${it.name}</h4><p class="text-[11px] text-stone-500 truncate">${it.material}</p></div>
       <button type="button" onclick="toggleShortlistItem('${it.id}')" class="w-8 h-8 rounded-lg hover:bg-red-50 text-stone-400 hover:text-red-600 flex items-center justify-center transition" title="Remove"><i class="fa-solid fa-trash-can text-xs"></i></button></div>`;
-  }).join("");
-}
-function sendShortlistToWhatsApp(){
-  if(!shortlist.length)return;
-  const list=shortlist.map((id,i)=>{const it=furnitureCatalog.find(x=>x.id===id);return `${i+1}. *${it.name}* (${it.id}) - ${it.material}`}).join("\n");
-  const msg=`Namaste Khushwant Furniture!\nI have shortlisted *${shortlist.length} furniture designs*. Please share custom quotations:\n\n${list}`;
-  window.open(`https://wa.me/${WA}?text=${encodeURIComponent(msg)}`,"_blank","noopener,noreferrer");
-}
+      }).join("");
+    }
+    function sendShortlistToWhatsApp() {
+      if (!shortlist.length) return;
+      const list = shortlist.map((id, i) => { const it = furnitureCatalog.find(x => x.id === id); return `${i + 1}. *${it.name}* (${it.id}) - ${it.material}` }).join("\n");
+      const msg = `Namaste Khushwant Furniture!\nI have shortlisted *${shortlist.length} furniture designs*. Please share custom quotations:\n\n${list}`;
+      window.open(`https://wa.me/${WA}?text=${encodeURIComponent(msg)}`, "_blank", "noopener,noreferrer");
+    }
 
-function renderProducts(items){
-  const grid=$("productGrid"),empty=$("emptyState");
-  $("visibleCount").textContent=items.length;
-  if(!items.length){grid.innerHTML="";empty.classList.remove("hidden");return}
-  empty.classList.add("hidden");
-  grid.innerHTML=items.map((it,idx)=>{
-    const saved=shortlist.includes(it.id);
-    return `<article data-aos="fade-up" data-aos-delay="${(idx%4)*80}" class="group bg-white rounded-2xl border border-stone-200 overflow-hidden shadow-sm flex flex-col">
+    function renderProducts(items) {
+      const grid = $("productGrid"), empty = $("emptyState");
+      $("visibleCount").textContent = items.length;
+      if (!items.length) { grid.innerHTML = ""; empty.classList.remove("hidden"); return }
+      empty.classList.add("hidden");
+      grid.innerHTML = items.map((it, idx) => {
+        const saved = shortlist.includes(it.id);
+        return `<article data-aos="fade-up" data-aos-delay="${(idx % 4) * 80}" class="group bg-white rounded-2xl border border-stone-200 overflow-hidden shadow-sm flex flex-col">
       <div class="relative aspect-[4/3] bg-stone-200 overflow-hidden cursor-pointer" onclick="openModal('${it.id}')">
         <img src="${it.image}" alt="${esc(it.name)}" loading="lazy" onerror="applySvgFallback(this,'${esc(it.name)}','${it.category}')" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
         <span class="absolute top-3 left-3 px-2.5 py-1 rounded-lg bg-black/70 backdrop-blur-sm text-white text-[11px] font-semibold">${it.category}</span>
-        <button type="button" onclick="event.stopPropagation();toggleShortlistItem('${it.id}')" title="${saved?"Remove from Shortlist":"Save to Shortlist"}" class="absolute top-3 right-3 w-8 h-8 rounded-lg ${saved?"btn-wood":"bg-white/95 text-pink-700 hover:bg-pink-600 hover:text-white"} shadow flex items-center justify-center transition"><i class="${saved?"fa-solid":"fa-regular"} fa-bookmark text-xs"></i></button>
+        <button type="button" onclick="event.stopPropagation();toggleShortlistItem('${it.id}')" title="${saved ? "Remove from Shortlist" : "Save to Shortlist"}" class="absolute top-3 right-3 w-8 h-8 rounded-lg ${saved ? "btn-wood" : "bg-white/95 text-pink-700 hover:bg-pink-600 hover:text-white"} shadow flex items-center justify-center transition"><i class="${saved ? "fa-solid" : "fa-regular"} fa-bookmark text-xs"></i></button>
         <button type="button" onclick="event.stopPropagation();openModal('${it.id}')" class="absolute bottom-3 left-3 right-3 py-2 px-3 rounded-xl bg-white/95 hover:bg-white text-brand-charcoal text-xs font-bold shadow opacity-95 sm:opacity-0 sm:group-hover:opacity-100 transition flex items-center justify-center gap-1.5"><i class="fa-solid fa-palette text-pink-600"></i> Customize Polish &amp; View</button>
       </div>
       <div class="p-4 sm:p-5 flex-1 flex flex-col justify-between">
@@ -505,116 +855,117 @@ function renderProducts(items){
         </div>
       </div>
     </article>`;
-  }).join("");
-  if(window.AOS)AOS.refreshHard();
-}
+      }).join("");
+      if (window.AOS) AOS.refreshHard();
+    }
 
-function buildTabs(){
-  const all=[["All","All Designs (54)"],...CATS.map(([c,n])=>[c,`${c.replace("&","&amp;")} (${n})`])];
-  $("categoryTabs").innerHTML=all.map(([c,l])=>`<button type="button" onclick="setCategory('${c.replace("&","&amp;")}')" data-cat="${c}" class="cat-btn px-4 py-2.5 rounded-xl text-sm font-semibold shadow-sm">${l}</button>`).join("");
-  $("deskNav").innerHTML=NAV.map(([c,l])=>`<a href="#catalog" onclick="setCategory('${c.replace("&","&amp;")}')" class="hover:text-pink-600 transition">${l}</a>`).join("")+`<a href="#lookbook" class="hover:text-pink-600 transition">Lookbook</a>`;
-  $("mobNav").innerHTML=NAV.map(([c,l])=>`<a href="#catalog" onclick="setCategory('${c.replace("&","&amp;")}')">${l}</a>`).join("")+`<a href="#lookbook">Lookbook</a><a href="#custom-order">Quote</a>`;
-}
-function setCategory(cat){
-  activeCategory=cat;
-  document.querySelectorAll(".cat-btn").forEach(b=>{b.classList.toggle("cat-on",b.dataset.cat===cat);b.classList.toggle("cat-off",b.dataset.cat!==cat)});
-  filterCatalog();
-}
-function filterCatalog(){
-  const q=$("searchInput").value.trim().toLowerCase(),wood=$("woodFilter").value.toLowerCase();
-  renderProducts(furnitureCatalog.filter(it=>
-    (activeCategory==="All"||it.category===activeCategory)&&
-    (wood==="all"||it.material.toLowerCase().includes(wood))&&
-    [it.name,it.material,it.category,it.id].some(v=>v.toLowerCase().includes(q))));
-}
-function resetFilters(){$("searchInput").value="";$("woodFilter").value="All";setCategory("All")}
+    function buildTabs() {
+      const all = [["All", "All Designs (54)"], ...CATS.map(([c, n]) => [c, `${c.replace("&", "&amp;")} (${n})`])];
+      $("categoryTabs").innerHTML = all.map(([c, l]) => `<button type="button" onclick="setCategory('${c.replace("&", "&amp;")}')" data-cat="${c}" class="cat-btn px-4 py-2.5 rounded-xl text-sm font-semibold shadow-sm">${l}</button>`).join("");
+      $("deskNav").innerHTML = NAV.map(([c, l]) => `<a href="#catalog" onclick="setCategory('${c.replace("&", "&amp;")}')" class="hover:text-pink-600 transition">${l}</a>`).join("") + `<a href="#lookbook" class="hover:text-pink-600 transition">Lookbook</a>`;
+      $("mobNav").innerHTML = NAV.map(([c, l]) => `<a href="#catalog" onclick="setCategory('${c.replace("&", "&amp;")}')">${l}</a>`).join("") + `<a href="#lookbook">Lookbook</a><a href="#custom-order">Quote</a>`;
+    }
+    function setCategory(cat) {
+      activeCategory = cat;
+      document.querySelectorAll(".cat-btn").forEach(b => { b.classList.toggle("cat-on", b.dataset.cat === cat); b.classList.toggle("cat-off", b.dataset.cat !== cat) });
+      filterCatalog();
+    }
+    function filterCatalog() {
+      const q = $("searchInput").value.trim().toLowerCase(), wood = $("woodFilter").value.toLowerCase();
+      renderProducts(furnitureCatalog.filter(it =>
+        (activeCategory === "All" || it.category === activeCategory) &&
+        (wood === "all" || it.material.toLowerCase().includes(wood)) &&
+        [it.name, it.material, it.category, it.id].some(v => v.toLowerCase().includes(q))));
+    }
+    function resetFilters() { $("searchInput").value = ""; $("woodFilter").value = "All"; setCategory("All") }
 
-function openModal(id){
-  const it=furnitureCatalog.find(x=>x.id===id);if(!it)return;
-  currentModalItem=it;selectedFinish=woodFinishes[0].name;
-  const img=$("modalImg");img.onerror=()=>applySvgFallback(img,it.name,it.category);img.src=it.image;img.alt=it.name;
-  $("modalBadge").textContent=it.category;
-  $("modalCode").textContent=`Studio Design Code: ${it.id}`;
-  $("modalTitle").textContent=it.name;
-  $("modalDesc").textContent=it.description;
-  $("modalMaterial").textContent=it.material;
-  renderFinishSwatches();updateModalWhatsApp();updateModalShortlistBtn(id);
-  const m=$("productModal");m.classList.remove("hidden");m.classList.add("flex");document.body.style.overflow="hidden";
-}
-function renderFinishSwatches(){
-  $("selectedFinishLabel").textContent=selectedFinish;
-  $("finishSwatches").innerHTML=woodFinishes.map(f=>{
-    const a=f.name===selectedFinish;
-    return `<button type="button" onclick="selectFinish('${f.name}')" class="flex items-center gap-2 px-2.5 py-1.5 rounded-xl border text-xs transition ${a?"border-pink-500 bg-pink-50 text-brand-woodDark font-bold":"border-stone-200 text-stone-600 hover:border-stone-400"}"><span class="w-3.5 h-3.5 rounded-full border border-black/20" style="background-color:${f.hex}"></span><span>${f.name.split(" ")[0]}</span></button>`;
-  }).join("");
-}
-function selectFinish(n){selectedFinish=n;renderFinishSwatches();updateModalWhatsApp()}
-function updateModalWhatsApp(){if(currentModalItem)$("modalWhatsAppBtn").href=getWhatsAppUrl(currentModalItem,selectedFinish)}
-function updateModalShortlistBtn(id){
-  const b=$("modalShortlistBtn"),s=shortlist.includes(id);
-  b.onclick=()=>toggleShortlistItem(id);
-  b.innerHTML=s?`<i class="fa-solid fa-bookmark text-pink-600"></i> <span>Saved in Shortlist</span>`:`<i class="fa-regular fa-bookmark"></i> <span>Save to Shortlist</span>`;
-}
-function closeModal(){const m=$("productModal");m.classList.add("hidden");m.classList.remove("flex");document.body.style.overflow=""}
+    function openModal(id) {
+      const it = furnitureCatalog.find(x => x.id === id); if (!it) return;
+      currentModalItem = it; selectedFinish = woodFinishes[0].name;
+      const img = $("modalImg"); img.onerror = () => applySvgFallback(img, it.name, it.category); img.src = it.image; img.alt = it.name;
+      $("modalBadge").textContent = it.category;
+      $("modalCode").textContent = `Studio Design Code: ${it.id}`;
+      $("modalTitle").textContent = it.name;
+      $("modalDesc").textContent = it.description;
+      $("modalMaterial").textContent = it.material;
+      renderFinishSwatches(); updateModalWhatsApp(); updateModalShortlistBtn(id);
+      const m = $("productModal"); m.classList.remove("hidden"); m.classList.add("flex"); document.body.style.overflow = "hidden";
+    }
+    function renderFinishSwatches() {
+      $("selectedFinishLabel").textContent = selectedFinish;
+      $("finishSwatches").innerHTML = woodFinishes.map(f => {
+        const a = f.name === selectedFinish;
+        return `<button type="button" onclick="selectFinish('${f.name}')" class="flex items-center gap-2 px-2.5 py-1.5 rounded-xl border text-xs transition ${a ? "border-pink-500 bg-pink-50 text-brand-woodDark font-bold" : "border-stone-200 text-stone-600 hover:border-stone-400"}"><span class="w-3.5 h-3.5 rounded-full border border-black/20" style="background-color:${f.hex}"></span><span>${f.name.split(" ")[0]}</span></button>`;
+      }).join("");
+    }
+    function selectFinish(n) { selectedFinish = n; renderFinishSwatches(); updateModalWhatsApp() }
+    function updateModalWhatsApp() { if (currentModalItem) $("modalWhatsAppBtn").href = getWhatsAppUrl(currentModalItem, selectedFinish) }
+    function updateModalShortlistBtn(id) {
+      const b = $("modalShortlistBtn"), s = shortlist.includes(id);
+      b.onclick = () => toggleShortlistItem(id);
+      b.innerHTML = s ? `<i class="fa-solid fa-bookmark text-pink-600"></i> <span>Saved in Shortlist</span>` : `<i class="fa-regular fa-bookmark"></i> <span>Save to Shortlist</span>`;
+    }
+    function closeModal() { const m = $("productModal"); m.classList.add("hidden"); m.classList.remove("flex"); document.body.style.overflow = "" }
 
-function renderLookbook(){
-  $("lookbookGrid").innerHTML=lookbookRooms.map((r,i)=>`
-    <div data-aos="zoom-in-up" data-aos-delay="${(i%3)*100}" onclick="openLightbox(${i})" class="group relative rounded-2xl overflow-hidden aspect-[4/3] bg-stone-300 cursor-pointer shadow-lg hover:shadow-2xl transition">
+    function renderLookbook() {
+      $("lookbookGrid").innerHTML = lookbookRooms.map((r, i) => `
+    <div data-aos="zoom-in-up" data-aos-delay="${(i % 3) * 100}" onclick="openLightbox(${i})" class="group relative rounded-2xl overflow-hidden aspect-[4/3] bg-stone-300 cursor-pointer shadow-lg hover:shadow-2xl transition">
       <img src="${r.image}" alt="${esc(r.title)}" loading="lazy" onerror="applySvgFallback(this,'${esc(r.title)}','Studio Lookbook')" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
       <div class="absolute inset-0 bg-gradient-to-t from-purple-950/85 via-pink-900/20 to-transparent"></div>
       <div class="absolute bottom-4 left-4 right-4 text-white"><h4 class="font-serif text-lg font-bold leading-snug">${r.title}</h4><p class="text-xs text-pink-100 mt-0.5">${r.caption}</p></div>
     </div>`).join("");
-}
-function openLightbox(i){
-  const r=lookbookRooms[i];
-  $("lightboxImg").src=r.image;$("lightboxTitle").textContent=r.title;$("lightboxCaption").textContent=r.caption;
-  const lb=$("lightboxModal");lb.classList.remove("hidden");lb.classList.add("flex");document.body.style.overflow="hidden";
-}
-function closeLightbox(){const lb=$("lightboxModal");lb.classList.add("hidden");lb.classList.remove("flex");document.body.style.overflow=""}
+    }
+    function openLightbox(i) {
+      const r = lookbookRooms[i];
+      $("lightboxImg").src = r.image; $("lightboxTitle").textContent = r.title; $("lightboxCaption").textContent = r.caption;
+      const lb = $("lightboxModal"); lb.classList.remove("hidden"); lb.classList.add("flex"); document.body.style.overflow = "hidden";
+    }
+    function closeLightbox() { const lb = $("lightboxModal"); lb.classList.add("hidden"); lb.classList.remove("flex"); document.body.style.overflow = "" }
 
-function sendCustomWhatsApp(e){
-  e.preventDefault();
-  const msg=`Namaste Khushwant Furniture!\n*Custom Quote Inquiry*\n• Name: ${$("custName").value.trim()}\n• City: ${$("custCity").value.trim()}\n• Category: ${$("custCategory").value}\n• Wood Polish: ${$("custFinish").value}\n• Notes: ${$("custNotes").value.trim()||"Please share catalog details & custom quote."}`;
-  window.open(`https://wa.me/${WA}?text=${encodeURIComponent(msg)}`,"_blank","noopener,noreferrer");
-}
+    function sendCustomWhatsApp(e) {
+      e.preventDefault();
+      const msg = `Namaste Khushwant Furniture!\n*Custom Quote Inquiry*\n• Name: ${$("custName").value.trim()}\n• City: ${$("custCity").value.trim()}\n• Category: ${$("custCategory").value}\n• Wood Polish: ${$("custFinish").value}\n• Notes: ${$("custNotes").value.trim() || "Please share catalog details & custom quote."}`;
+      window.open(`https://wa.me/${WA}?text=${encodeURIComponent(msg)}`, "_blank", "noopener,noreferrer");
+    }
 
-$("productModal").addEventListener("click",e=>{if(e.target.id==="productModal")closeModal()});
-$("lightboxModal").addEventListener("click",e=>{if(e.target.id==="lightboxModal")closeLightbox()});
-document.addEventListener("keydown",e=>{if(e.key==="Escape"){closeModal();closeLightbox();toggleShortlistDrawer(false)}});
+    $("productModal").addEventListener("click", e => { if (e.target.id === "productModal") closeModal() });
+    $("lightboxModal").addEventListener("click", e => { if (e.target.id === "lightboxModal") closeLightbox() });
+    document.addEventListener("keydown", e => { if (e.key === "Escape") { closeModal(); closeLightbox(); toggleShortlistDrawer(false) } });
 
-// Scroll progress bar + back to top + header shadow
-const bar=document.createElement("div");bar.id="kfProgress";document.body.appendChild(bar);
-const topBtn=document.createElement("button");topBtn.id="kfTop";topBtn.setAttribute("aria-label","Back to top");
-topBtn.innerHTML='<i class="fa-solid fa-arrow-up"></i>';
-topBtn.onclick=()=>window.scrollTo({top:0,behavior:"smooth"});document.body.appendChild(topBtn);
-window.addEventListener("scroll",()=>{
-  const h=document.documentElement;
-  bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+"%";
-  topBtn.classList.toggle("show",h.scrollTop>600);
-  $("dualStickyHeader").classList.toggle("shadow-lg",h.scrollTop>20);
-});
+    // Scroll progress bar + back to top + header shadow
+    const bar = document.createElement("div"); bar.id = "kfProgress"; document.body.appendChild(bar);
+    const topBtn = document.createElement("button"); topBtn.id = "kfTop"; topBtn.setAttribute("aria-label", "Back to top");
+    topBtn.innerHTML = '<i class="fa-solid fa-arrow-up"></i>';
+    topBtn.onclick = () => window.scrollTo({ top: 0, behavior: "smooth" }); document.body.appendChild(topBtn);
+    window.addEventListener("scroll", () => {
+      const h = document.documentElement;
+      bar.style.width = (h.scrollTop / (h.scrollHeight - h.clientHeight) * 100) + "%";
+      topBtn.classList.toggle("show", h.scrollTop > 600);
+      $("dualStickyHeader").classList.toggle("shadow-lg", h.scrollTop > 20);
+    });
 
-// Our Gallery — apni images lagane ke liye sirf neeche ka link (2nd value) badal do
-const galleryItems=[
-["Modern TV Cabinet",IMG.tvUnit],["Wall TV Unit",IMG.livingRoom],["Wooden Coffee Table",IMG.coffee1],["Nesting Tables",IMG.coffee2],["Office Desk",IMG.desk2],
-["Executive Desk",IMG.desk1],["Dressing Vanity",IMG.vanity],["Shoe Cabinet",IMG.console],["Bookcase",IMG.bookcase],["Display Cabinet",IMG.crockery]];
-function renderGallery(){
-  $("galleryGrid").innerHTML=galleryItems.map(([t,src],i)=>`
-    <div data-aos="fade-up" data-aos-delay="${(i%5)*80}" onclick="openGallery(${i})" class="group bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl hover:-translate-y-2 transition duration-300 cursor-pointer">
+    // Our Gallery — apni images lagane ke liye sirf neeche ka link (2nd value) badal do
+    const galleryItems = [
+      ["Modern TV Cabinet", IMG.tvUnit], ["Wall TV Unit", IMG.livingRoom], ["Wooden Coffee Table", IMG.coffee1], ["Nesting Tables", IMG.coffee2], ["Office Desk", IMG.desk2],
+      ["Executive Desk", IMG.desk1], ["Dressing Vanity", IMG.vanity], ["Shoe Cabinet", IMG.console], ["Bookcase", IMG.bookcase], ["Display Cabinet", IMG.crockery]];
+    function renderGallery() {
+      $("galleryGrid").innerHTML = galleryItems.map(([t, src], i) => `
+    <div data-aos="fade-up" data-aos-delay="${(i % 5) * 80}" onclick="openGallery(${i})" class="group bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl hover:-translate-y-2 transition duration-300 cursor-pointer">
       <div class="aspect-[6/5] overflow-hidden bg-stone-200"><img src="${src}" alt="${t}" loading="lazy" onerror="applySvgFallback(this,'${t}','Gallery')" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" /></div>
       <h3 class="py-3 px-2 text-center text-sm sm:text-base font-bold text-brand-woodDark group-hover:text-pink-600 transition">${t}</h3>
     </div>`).join("");
-}
-function openGallery(i){
-  const [t,src]=galleryItems[i];
-  $("lightboxImg").src=src;$("lightboxTitle").textContent=t;$("lightboxCaption").textContent="Khushwant Furniture • Custom made to order";
-  const lb=$("lightboxModal");lb.classList.remove("hidden");lb.classList.add("flex");document.body.style.overflow="hidden";
-}
+    }
+    function openGallery(i) {
+      const [t, src] = galleryItems[i];
+      $("lightboxImg").src = src; $("lightboxTitle").textContent = t; $("lightboxCaption").textContent = "Khushwant Furniture • Custom made to order";
+      const lb = $("lightboxModal"); lb.classList.remove("hidden"); lb.classList.add("flex"); document.body.style.overflow = "hidden";
+    }
 
-// Init
-AOS.init({duration:750,once:true,offset:50,easing:"ease-out-cubic"});
-buildTabs();setCategory("All");renderGallery();renderLookbook();renderShortlistUI();
-setInterval(()=>cycleHero(1),5000);
-</script>
+    // Init
+    AOS.init({ duration: 750, once: true, offset: 50, easing: "ease-out-cubic" });
+    buildTabs(); setCategory("All"); renderGallery(); renderLookbook(); renderShortlistUI();
+    setInterval(() => cycleHero(1), 5000);
+  </script>
 </body>
+
 </html>
